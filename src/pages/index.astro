@@ -1,0 +1,231 @@
+---
+import IconDeviceGamepad from '@tabler/icons-astro/icons/device-gamepad-2';
+import IconNews from '@tabler/icons-astro/icons/news';
+import IconTerminal from '@tabler/icons-astro/icons/terminal-2';
+import EntryList from '../components/EntryList.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { archives, base, entriesPerPage, links, name, newestFirst, profileImage } from '../content';
+
+const latest = newestFirst(Object.values(archives).flat()).slice(0, entriesPerPage);
+---
+
+<SiteLayout
+  title={`${name} · IA y videojuegos`}
+  description="Actualidad de la inteligencia artificial en español y reflexiones sobre a qué jugamos y cómo lo hacemos."
+  wide
+>
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-art" src={`${base}images/portada-eternalsuli.jpg`} alt="" width="1920" height="640" fetchpriority="high" />
+    <div class="hero-content">
+      <a class="hero-author" href={links.x} aria-label={`${name} en X`}>
+        <img src={profileImage} alt="" width="36" height="36" />
+        <span>{name}</span>
+      </a>
+      <h1 id="hero-title">
+        La IA que usamos.
+        <span>Cómo jugamos.</span>
+      </h1>
+      <p>Actualidad de la inteligencia artificial en español y una mirada más pausada a los videojuegos.</p>
+      <div class="hero-actions">
+        <a class="hero-link primary" href="#recientes">Leer lo último</a>
+        <a class="hero-link" href="#sobre-mi">Sobre mí</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="about" aria-labelledby="about-title">
+    <h2 id="about-title">Soy Jesús. En internet, EternalSuli.</h2>
+    <p class="about-intro">Sigo la actualidad de la IA y me gusta construir herramientas que encajen con mi forma de trabajar. En X comparto lo que voy probando. En LinkedIn escribo sobre desarrollo, código abierto y cómo cambia nuestra relación con el software cuando podemos crearlo a medida.</p>
+
+    <div class="topics">
+      <section class="topic news" aria-labelledby="sobre-ia">
+        <IconNews size={25} stroke={1.65} aria-hidden="true" />
+        <h3 id="sobre-ia">Actualidad de IA</h3>
+        <p>Cuando sale un modelo o cambia una herramienta, busco el anuncio original, compruebo a quién llega y cuento qué se puede usar ya.</p>
+      </section>
+      <section class="topic practice" aria-labelledby="sobre-pruebas">
+        <IconTerminal size={25} stroke={1.65} aria-hidden="true" />
+        <h3 id="sobre-pruebas">Después de la demo</h3>
+        <p>Pruebo la IA con tareas que ya tenía que hacer. Así puedo contar cuánto tiempo me ahorra, qué tengo que corregir y si volvería a usarla mañana.</p>
+      </section>
+      <section class="topic games" aria-labelledby="sobre-juegos">
+        <IconDeviceGamepad size={25} stroke={1.65} aria-hidden="true" />
+        <h3 id="sobre-juegos">A qué jugamos y cómo</h3>
+        <p>Cuando saco tiempo, escribo sobre por qué volvemos a ciertos juegos, qué cambia al jugar con amigos y cuándo una partida pasa de ser un descanso a otra tarea pendiente.</p>
+      </section>
+    </div>
+
+    <section class="project" aria-labelledby="project-title">
+      <h3 id="project-title">También construyo para la web</h3>
+      <p>En mi portfolio reúno experimentos con Astro y Three.js, desde un observatorio 3D hasta un catálogo que se puede filtrar. Me gusta pasar de una idea a algo que otra persona pueda abrir y probar.</p>
+      <a href={links.portfolio}>Ver mi portfolio en GitHub</a>
+    </section>
+  </section>
+
+  <section id="recientes" class="feed" aria-labelledby="recientes-titulo">
+    <h2 id="recientes-titulo">Últimas publicaciones</h2>
+    {latest.length > 0 ? <EntryList entries={latest} showSection /> : <p>Aún no hay publicaciones.</p>}
+    <nav class="archive-links" aria-label="Archivos de publicaciones">
+      <a href={`${base}noticias/`}>Todas las noticias</a>
+      <a href={`${base}articulos/`}>Todos los artículos</a>
+    </nav>
+  </section>
+</SiteLayout>
+
+<style>
+  .hero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    min-height: clamp(29rem, 45vw, 35rem);
+    padding: clamp(3rem, 6vw, 5rem) var(--gutter);
+    background: #020405;
+    color: #f7f9fa;
+  }
+
+  .hero-art {
+    position: absolute;
+    z-index: -2;
+    inset: auto 0 0;
+    width: 100%;
+    height: auto;
+    mask-image: linear-gradient(transparent, #000 18%, #000 88%, transparent);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 49%, #020405 2%, rgb(2 4 5 / 85%) 31%, transparent 76%);
+  }
+
+  .hero-content { max-width: 46rem; }
+
+  .hero-author {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.25rem 0.9rem 0.25rem 0.25rem;
+    border: 1px solid #38474d;
+    border-radius: 999px;
+    background: #0e171c;
+    color: #e4ecf1;
+    font-size: 0.875rem;
+    font-weight: 680;
+    text-decoration: none;
+  }
+
+  .hero-author img { display: block; border-radius: 50%; }
+  .hero-author:hover { background: #17272f; }
+
+  h1 {
+    margin: clamp(1rem, 2.8vw, 1.65rem) 0 0;
+    font-size: clamp(2.55rem, 7.15vw, 6.15rem);
+    font-weight: 790;
+    line-height: 0.98;
+    letter-spacing: -0.07em;
+    text-wrap: balance;
+  }
+
+  h1 span { display: block; color: #a7e8df; }
+
+  .hero p {
+    max-width: 40ch;
+    margin: clamp(1rem, 2.7vw, 1.55rem) auto 0;
+    color: #cad3db;
+    font-size: clamp(1rem, 2.1vw, 1.2rem);
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; margin-top: 1.45rem; }
+
+  .hero-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.45rem 1.05rem;
+    border: 1px solid #52616c;
+    border-radius: 999px;
+    background: #0a1116;
+    color: #f5f7f9;
+    font-size: 0.9rem;
+    font-weight: 680;
+    text-decoration: none;
+  }
+
+  .hero-link:hover { background: #17272f; }
+  .hero-link.primary { border-color: #b7f4eb; background: #b7f4eb; color: #102123; }
+  .hero-link.primary:hover { background: #d3fff8; }
+
+  .about { max-width: 67rem; margin-inline: auto; padding: clamp(2.3rem, 5vw, 4.25rem) var(--gutter); }
+  .about h2, .feed h2 {
+    margin: 0;
+    font-size: clamp(1.65rem, 4vw, 2.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .about-intro {
+    max-width: 63ch;
+    margin: 0.95rem auto 0;
+    color: var(--muted);
+    font-size: clamp(1rem, 2vw, 1.08rem);
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+
+  .topics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.65rem, 1.5vw, 1rem);
+    margin-top: clamp(1.5rem, 4vw, 2.55rem);
+  }
+
+  .topic {
+    --topic-accent: light-dark(#176454, #a5e3d3);
+    --topic-wash: light-dark(#f0faf6, #091410);
+    padding: clamp(1rem, 2.25vw, 1.55rem);
+    border: 1px solid var(--rule);
+    border-radius: 0.9rem;
+    background: linear-gradient(var(--topic-wash), var(--background) 78%);
+  }
+
+  .topic.practice { --topic-accent: light-dark(#295885, #a8d1ff); --topic-wash: light-dark(#f1f7ff, #0b1420); }
+  .topic.games { --topic-accent: light-dark(#5c4688, #d0befb); --topic-wash: light-dark(#f6f2fd, #16101f); }
+  .topic svg { color: var(--topic-accent); }
+  .topic h3 { margin: 0.5rem 0 0.55rem; font-size: 1.11rem; letter-spacing: -0.025em; }
+  .topic p { margin: 0; color: var(--muted); font-size: 0.9375rem; line-height: 1.55; text-wrap: pretty; }
+
+  .project {
+    max-width: 46rem;
+    margin: clamp(1.6rem, 3.8vw, 2.45rem) auto 0;
+    padding: clamp(1.25rem, 3vw, 1.75rem);
+    border-block: 1px solid var(--rule);
+  }
+
+  .project h3 { margin: 0; font-size: 1.2rem; letter-spacing: -0.025em; }
+  .project p { max-width: 56ch; margin: 0.45rem auto 0.75rem; color: var(--muted); text-wrap: pretty; }
+  .project a { display: inline-block; color: var(--accent); font-size: 0.875rem; font-weight: 650; }
+
+  .feed { max-width: 54rem; margin-inline: auto; padding: clamp(1.5rem, 4vw, 2.8rem) var(--gutter); border-top: 1px solid var(--rule); }
+  .feed h2 { margin-bottom: 0.8rem; font-size: clamp(1.4rem, 3vw, 1.95rem); }
+  .archive-links { margin-top: 0.85rem; color: var(--accent); }
+
+  @media (max-width: 45rem) {
+    .topics { grid-template-columns: minmax(0, 1fr); }
+    .topic p { max-width: 52ch; margin-inline: auto; }
+  }
+
+  @media (max-width: 36rem) {
+    .hero { min-height: 0; padding-block: 8.3rem 2.55rem; }
+    h1 { font-size: clamp(2rem, 9.2vw, 2.9rem); }
+    .hero-art { inset: 0 auto auto 50%; width: max(100%, 28rem); transform: translateX(-50%); mask-image: linear-gradient(#000 52%, transparent); }
+    .hero::after { background: linear-gradient(transparent 8%, rgb(2 4 5 / 40%) 29%, #020405 53%); }
+  }
+</style>

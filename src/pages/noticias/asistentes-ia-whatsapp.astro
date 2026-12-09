@@ -1,0 +1,42 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { whatsappNews } from '../../content';
+---
+
+<ArticleLayout entry={whatsappNews} description={whatsappNews.summary} coverWidth={1200} coverHeight={800}>
+  <section>
+    <h2>Qué está investigando el Reino Unido</h2>
+    <p>
+      La autoridad británica de competencia (CMA) abrió una investigación el 9 de diciembre para averiguar si Meta restringió
+      el acceso a WhatsApp a varios asistentes rivales mientras daba acceso directo a su propio agente, Muse.
+      <a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp">Comunicado de la CMA</a>.
+    </p>
+    <p>
+      La CMA estudia una medida temporal que permitiría a esos asistentes operar en WhatsApp en el Reino Unido mientras
+      dure la investigación. La decisión sobre esa medida sigue pendiente.
+      <a href="https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk">Expediente de la CMA</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Qué puedes usar ya en España</h2>
+    <p>
+      En España, Meta anunció el 7 de diciembre que Muse ya se puede usar desde WhatsApp, su app y la web.
+      Tiene una opción gratuita para mayores de 18 años. Según Meta, puede ayudarte a preparar un itinerario o una lista de la compra.
+      <a href="https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/">Anuncio de Meta en España</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Cómo compararlos en una tarea real</h2>
+    <p>
+      Dale a Muse y a tu asistente habitual el mismo encargo en sus respectivas apps.
+      «Tengo arroz, huevos y calabacín. Dame dos cenas para dos personas que pueda preparar en 20 minutos.
+      Dime qué ingredientes me faltan y en qué cantidades».
+    </p>
+    <p>
+      Cuenta cuántas veces tienes que corregir cantidades o recordar el límite de tiempo.
+      Poder elegir dentro de WhatsApp tendría sentido si puedes quedarte con el asistente que te ahorra más trabajo en pruebas como esta.
+    </p>
+  </section>
+</ArticleLayout>

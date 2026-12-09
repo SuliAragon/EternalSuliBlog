@@ -1,0 +1,239 @@
+---
+import IconBrandGithub from '@tabler/icons-astro/icons/brand-github';
+import IconBrandLinkedin from '@tabler/icons-astro/icons/brand-linkedin';
+import IconBrandX from '@tabler/icons-astro/icons/brand-x';
+import IconBrandYoutube from '@tabler/icons-astro/icons/brand-youtube';
+import IconMoon from '@tabler/icons-astro/icons/moon';
+import IconSun from '@tabler/icons-astro/icons/sun';
+import { base, links, sectionTitles } from '../content';
+
+interface Props {
+  title: string;
+  description: string;
+  wide?: boolean;
+}
+
+const { title, description, wide = false } = Astro.props;
+const currentSection = Astro.url.pathname.slice(base.length).split('/')[0];
+const navigation = [
+  { path: '', label: 'Inicio' },
+  { path: 'noticias', label: sectionTitles.noticias },
+  { path: 'articulos', label: sectionTitles.articulos },
+  { path: 'youtube', label: 'YouTube' },
+];
+const socialLinks = [
+  { url: links.x, label: 'X', Icon: IconBrandX },
+  { url: links.linkedin, label: 'LinkedIn', Icon: IconBrandLinkedin },
+  { url: links.repository || links.github, label: links.repository ? 'Repositorio en GitHub' : 'GitHub', Icon: IconBrandGithub },
+  { url: links.youtube, label: 'YouTube', Icon: IconBrandYoutube },
+];
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="dark light" />
+    <title>{title}</title>
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem('eternalsuli-color-mode');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header id="inicio" class="site-header">
+      <div class="top-bar frame">
+        <nav aria-label="Navegación principal">
+          {navigation.map(({ path, label }) => {
+            const href = path ? `${base}${path}/` : base;
+            const current = Astro.url.pathname === href ? 'page' : path === currentSection ? 'location' : undefined;
+            return <a href={href} aria-current={current}>{label}</a>;
+          })}
+        </nav>
+        <button id="theme-button" class="theme-button" type="button" aria-label="Modo oscuro" aria-pressed="false" hidden>
+          <IconMoon class="moon" size={19} aria-hidden="true" />
+          <IconSun class="sun" size={19} aria-hidden="true" />
+        </button>
+      </div>
+    </header>
+
+    <main id="contenido" class:list={['site-main', 'frame', { 'site-main-wide': wide }]} tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="frame">
+      <nav aria-label="Redes sociales y repositorio">
+        {socialLinks.map(({ url, label, Icon }) => (
+          <a href={url} aria-label={label} title={label}><Icon size={20} aria-hidden="true" /></a>
+        ))}
+      </nav>
+    </footer>
+
+    <script>
+      const button = document.querySelector<HTMLButtonElement>('#theme-button');
+      const root = document.documentElement;
+      if (button) {
+        const synchronizeButton = () => {
+          button.setAttribute('aria-pressed', String(root.dataset.theme !== 'light'));
+        };
+
+        synchronizeButton();
+        button.hidden = false;
+        button.addEventListener('click', () => {
+          const theme = button.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
+          root.dataset.theme = theme;
+          synchronizeButton();
+          try {
+            localStorage.setItem('eternalsuli-color-mode', theme);
+          } catch {}
+        });
+      }
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    color-scheme: dark;
+    --background: light-dark(#fff, #000);
+    --foreground: light-dark(#141921, #fafafa);
+    --muted: light-dark(#596572, #a9afb8);
+    --rule: light-dark(#e1e6eb, #2b2e33);
+    --surface: light-dark(#f3f6f9, #141519);
+    --accent: light-dark(#2456b8, #a4baff);
+    --background-dot: light-dark(#e2e8ef, #24282e);
+    --gutter: clamp(1rem, 3.6vw, 2.45rem);
+    --header-height: 3.75rem;
+  }
+
+  :root[data-theme='light'] { color-scheme: light; }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background: var(--background);
+    background-image: radial-gradient(var(--background-dot) 0.8px, transparent 1px);
+    background-size: 19px 19px;
+    background-attachment: fixed;
+    color: var(--foreground);
+    font: 1rem / 1.5 system-ui, sans-serif;
+    text-align: center;
+  }
+
+  a { color: inherit; text-underline-offset: 0.2em; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  main, section { scroll-margin-block-start: calc(var(--header-height) + 1rem); }
+
+  .frame { width: min(54rem, 100%); margin-inline: auto; }
+
+  .site-main {
+    flex: 1;
+    min-width: 0;
+    border-inline: 1px solid var(--rule);
+    background: var(--background);
+  }
+
+  .site-main-wide { width: min(80rem, 100%); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .site-main { animation: enter-page 0.48s ease-out both; }
+  }
+
+  @keyframes enter-page {
+    from { opacity: 0; transform: translateY(0.7rem); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 3;
+    padding: 0.5rem 0.75rem;
+    background: var(--background);
+  }
+
+  .skip-link:not(:focus) { clip-path: inset(50%); }
+
+  .site-header {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: var(--background);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .top-bar {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: var(--header-height);
+    padding-inline: 3.25rem;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: clamp(0.5rem, 3.1vw, 2rem);
+    row-gap: 0.25rem;
+    font-size: 0.875rem;
+  }
+
+  nav a { text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  .top-bar nav a { display: grid; align-items: center; min-height: 2.75rem; color: var(--muted); font-weight: 600; }
+  .top-bar nav a[aria-current] { color: var(--foreground); font-weight: 750; }
+
+  .theme-button {
+    position: absolute;
+    inset-inline-end: clamp(0.45rem, 2vw, 1rem);
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    line-height: 0;
+  }
+
+  .theme-button:hover { background: var(--surface); }
+  .theme-button .sun, .theme-button[aria-pressed='true'] .moon { display: none; }
+  .theme-button[aria-pressed='true'] .sun { display: inline; }
+
+  footer {
+    padding: 1.2rem var(--gutter) 1.45rem;
+    border-top: 1px solid var(--rule);
+    border-inline: 1px solid var(--rule);
+    background: var(--background);
+    color: var(--muted);
+  }
+
+  footer nav { gap: 0.65rem; }
+
+  footer nav a {
+    display: grid;
+    place-items: center;
+    width: 2.65rem;
+    height: 2.65rem;
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+  }
+
+  footer nav a:hover { background: var(--surface); color: var(--foreground); }
+
+  @media (max-width: 24rem) {
+    .top-bar nav { font-size: 0.8125rem; }
+  }
+</style>

@@ -1,0 +1,17 @@
+{
+  "name": "blog-eternalsuli",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@tabler/icons-astro": "^3.56.0",
+    "astro": "^6.0.0"
+  }
+}

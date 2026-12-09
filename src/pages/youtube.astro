@@ -1,0 +1,22 @@
+---
+import IconBrandYoutube from '@tabler/icons-astro/icons/brand-youtube';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { links, name } from '../content';
+---
+
+<SiteLayout title={`YouTube · ${name}`} description="El espacio de YouTube de EternalSuli está en construcción.">
+  <section class="channel" aria-labelledby="youtube-title">
+    <IconBrandYoutube size={36} stroke={1.6} aria-hidden="true" />
+    <h1 id="youtube-title">YouTube</h1>
+    <p>Esta sección está en construcción.</p>
+    <a href={links.youtube}>Ver mi canal</a>
+  </section>
+</SiteLayout>
+
+<style>
+  .channel { padding: clamp(3rem, 12vw, 7rem) var(--gutter); }
+  h1 { margin: 0.55rem 0 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -0.035em; }
+  p { margin: 0.7rem 0 1.2rem; color: var(--muted); }
+  a { display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0.4rem 1rem; border: 1px solid var(--rule); border-radius: 999px; font-size: 0.9rem; font-weight: 650; text-decoration: none; }
+  a:hover { background: var(--surface); }
+</style>

@@ -1,0 +1,67 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import EntryList from '../../components/EntryList.astro';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { archives, entriesPerPage, name, newestFirst, sectionTitles, type Entry, type Section } from '../../content';
+
+export const getStaticPaths = (({ paginate }) => {
+  const sections = Object.keys(archives) as Section[];
+  return sections.flatMap((section) => paginate(newestFirst(archives[section]), {
+    params: { section },
+    props: { section },
+    pageSize: entriesPerPage,
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  section: Section;
+  page: Page<Entry>;
+}
+
+const { section, page } = Astro.props;
+const heading = sectionTitles[section];
+const title = page.currentPage === 1 ? heading : `${heading} · Página ${page.currentPage}`;
+const description = section === 'noticias'
+  ? 'Actualidad de la inteligencia artificial en español.'
+  : 'Pruebas, ideas y reflexiones sobre inteligencia artificial, software y videojuegos.';
+---
+
+<SiteLayout title={`${title} · ${name}`} description={description}>
+  <div class="archive">
+    <header class="archive-header">
+      <h1>{heading}</h1>
+      <p>{description}</p>
+    </header>
+
+    {page.data.length > 0 ? <EntryList entries={page.data} offset={page.start} /> : <p>Aún no hay publicaciones.</p>}
+
+    {page.lastPage > 1 && (
+      <nav class="pagination" aria-label={`Paginación de ${heading.toLowerCase()}`}>
+        {page.url.prev && <a class="previous" href={page.url.prev} rel="prev">Anterior</a>}
+        <span>Página {page.currentPage} de {page.lastPage}</span>
+        {page.url.next && <a class="next" href={page.url.next} rel="next">Siguiente</a>}
+      </nav>
+    )}
+  </div>
+</SiteLayout>
+
+<style>
+  .archive { padding: clamp(2.5rem, 8vw, 4.5rem) var(--gutter); }
+  .archive-header { margin-bottom: 1.3rem; padding-bottom: 1.55rem; border-bottom: 1px solid var(--rule); }
+  h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -0.035em; }
+  .archive-header p { margin: 0.65rem 0 0; color: var(--muted); }
+
+  .pagination {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    margin-top: 1.4rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .pagination span { grid-column: 2; grid-row: 1; color: var(--muted); }
+  .pagination a { grid-row: 1; padding-block: 0.55rem; color: var(--accent); font-weight: 650; }
+  .previous { grid-column: 1; justify-self: start; }
+  .next { grid-column: 3; justify-self: end; }
+</style>

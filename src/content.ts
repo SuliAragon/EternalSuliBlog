@@ -1,0 +1,61 @@
+export const sectionTitles = { noticias: 'Noticias', articulos: 'Artículos' } as const;
+export type Section = keyof typeof sectionTitles;
+
+export interface Entry {
+  section: Section;
+  title: string;
+  url: string;
+  summary?: string;
+  cover?: string;
+  date?: string;
+  credit: string;
+}
+
+export const name = 'EternalSuli';
+export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+export const profileImage = `${base}images/perfil-eternalsuli.jpg`;
+export const entriesPerPage = 7;
+
+const dateFormatter = new Intl.DateTimeFormat('es-ES', { dateStyle: 'long', timeZone: 'UTC' });
+
+export const formatDate = (date: string) => dateFormatter.format(new Date(date));
+
+export const whatsappNews = {
+  section: 'noticias',
+  title: '¿Podrás elegir qué IA usas en WhatsApp?',
+  url: `${base}noticias/asistentes-ia-whatsapp/`,
+  summary: 'Meta acaba de lanzar Muse en España. Mientras tanto, el regulador británico estudia si WhatsApp debería volver a dar acceso a asistentes de IA rivales.',
+  cover: 'images/whatsapp-ia.jpg',
+  date: '2026-12-09',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [whatsappNews];
+
+export const editorial = {
+  section: 'articulos',
+  title: 'Por qué voy a hablar menos de videojuegos y más de inteligencia artificial en X',
+  url: `${base}articulos/videojuegos-e-inteligencia-artificial/`,
+  summary: 'Quiero dedicar más espacio en X a probar herramientas de IA y contar cómo me van. Los videojuegos tendrán su sitio en YouTube.',
+  cover: 'images/articulo-eternalsuli.jpg',
+  date: '2026-12-09',
+  credit: 'EternalSuli',
+  source: 'https://x.com/EternalSuli/status/2130724381915488360',
+} satisfies Entry & { source: string };
+
+export const articles: Entry[] = [editorial];
+
+export const archives = { noticias: news, articulos: articles };
+
+export function newestFirst(entries: readonly Entry[]) {
+  return [...entries].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+}
+
+export const links = {
+  x: 'https://x.com/EternalSuli',
+  linkedin: 'https://www.linkedin.com/feed/',
+  github: 'https://github.com/SuliAragon',
+  portfolio: 'https://github.com/SuliAragon/PortFolioWebProyect',
+  repository: '',
+  youtube: 'https://www.youtube.com/@EternalSuli',
+};

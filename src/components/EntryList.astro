@@ -1,0 +1,24 @@
+---
+import EntryCard from './EntryCard.astro';
+import type { Entry } from '../content';
+
+interface Props {
+  entries: readonly Entry[];
+  offset?: number;
+  showSection?: boolean;
+}
+
+const { entries, offset = 0, showSection = false } = Astro.props;
+---
+
+<div class="entries">
+  {entries.map((entry, index) => (
+    <EntryCard
+      entry={entry}
+      headingId={`entrada-${offset + index + 1}`}
+      containCover={entry.section === 'articulos'}
+      coverOnRight={(offset + index) % 2 === 1}
+      showSection={showSection}
+    />
+  ))}
+</div>

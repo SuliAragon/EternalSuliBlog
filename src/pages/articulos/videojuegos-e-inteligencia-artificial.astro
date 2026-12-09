@@ -1,0 +1,33 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { editorial } from '../../content';
+---
+
+<ArticleLayout entry={editorial} description={editorial.summary} coverWidth={1200} coverHeight={480}>
+  <section>
+    <h2>Por qué quiero hablar más de IA</h2>
+    <p>
+      Hace tiempo que publico sobre videojuegos, pero cada vez que entro en X acabo leyendo sobre inteligencia artificial.
+      Me interesa ver qué está probando la gente, qué le funciona y en qué se atasca. Quiero compartir mis propias pruebas
+      y contar en español lo que vaya aprendiendo.
+    </p>
+  </section>
+
+  <section>
+    <h2>Qué pasa cuando pruebas la herramienta</h2>
+    <p>
+      Una demo te enseña que puedes montar una web en unos minutos. A mí me interesa cuánto tardas en dejarla lista para usar,
+      qué tienes que tocar a mano y en qué momento te das cuenta de que la IA se ha inventado algo.
+      Esas son las preguntas que quiero hacerme cada vez que pruebe una herramienta.
+    </p>
+  </section>
+
+  <section>
+    <h2>Los videojuegos siguen en YouTube</h2>
+    <p>
+      Quiero volver a jugar por gusto y hacer vídeos cuando tenga algo que contar. Me apetece explorar formatos que me dejen
+      hablar con calma de un juego, incluso cuando ya ha pasado la conversación del lanzamiento.
+      <a href={editorial.source}>Publicación original en X</a>.
+    </p>
+  </section>
+</ArticleLayout>
