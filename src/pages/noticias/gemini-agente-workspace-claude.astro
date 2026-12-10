@@ -1,0 +1,28 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { geminiWorkspaceNews } from '../../content';
+---
+
+<ArticleLayout entry={geminiWorkspaceNews} description={geminiWorkspaceNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Un correo de un cliente llega justo antes de una reunión. En lugar de buscar el calendario del proyecto en Drive y redactar la respuesta desde cero, puedes encargarle a Gemini que reúna la información y deje un borrador para revisar. Es uno de los ejemplos con los que Google <a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace">presentó el 9 de diciembre</a> la ampliación mundial de su agente para empresas. La novedad está en poder delegar varios pasos desde la misma herramienta donde llegó el encargo.</p>
+  </section>
+
+  <section>
+    <h2>Qué puede hacer dentro de Workspace</h2>
+    <p>Google está integrando el agente en aplicaciones como Gmail, Chat y Docs. Una tarea puede empezar en un correo, continuar con la búsqueda de archivos en Drive y acabar en una hoja de cálculo o en un borrador de respuesta. En el ejemplo de Google, el agente deja el correo listo y espera a que alguien lo revise y lo envíe. Como las tareas se ejecutan en la nube, cerrar el portátil no interrumpe el trabajo en curso.</p>
+    <p>En una empresa que use herramientas de distintos proveedores, <a href="https://cloud.google.com/blog/topics/partners/introducing-partner-plugins">los conectores</a> también permiten incorporar datos de servicios como Slack o Salesforce, si la organización los habilita.</p>
+    <p>También llegan los «minis», agentes especializados que se pueden preparar para tareas concretas. Un equipo podría tener uno para convertir las notas de una reunión en una lista de pendientes. Los minis de equipo tienen su propia cuenta de Workspace y pueden intervenir cuando alguien los menciona en Google Chat o en un comentario de Docs. Su acceso depende de los permisos que les configure la organización.</p>
+  </section>
+
+  <section>
+    <h2>Claude ya se puede habilitar; OpenAI llega después</h2>
+    <p>Aunque el agente lleva el nombre de Gemini, <a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent">Google Cloud ya permite</a> que los administradores habiliten Claude Opus 5.5 y Claude Sonnet 5.5. Los modelos de OpenAI están anunciados para la semana del 14 de diciembre en fase de prueba, con un despliegue progresivo. Eso permite elegir entre varios modelos sin cambiar la herramienta desde la que el equipo da el encargo y revisa el resultado.</p>
+  </section>
+
+  <section>
+    <h2>Quién puede probarlo</h2>
+    <p>El lanzamiento es mundial, pero el acceso no llega de golpe a todas las cuentas. En las nuevas altas de Workspace Business Standard y Business Plus, Google empieza a desplegar tanto la versión integrada en las aplicaciones como la independiente, en web y móvil. Para las nuevas altas de Business Starter, el anuncio solo incluye la versión independiente. <a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent">Los clientes existentes</a> irán recibiendo acceso en las próximas semanas. Los minis también empiezan en fase de prueba.</p>
+    <p>Para un equipo, la utilidad se puede medir con una tarea sencilla: pedir al agente que reúna los compromisos de varios correos y prepare una tabla con responsables y fechas. Si revisar la tabla lleva menos que rehacerla, el agente habrá ahorrado trabajo. Si confunde una fecha tentativa con una definitiva, alguien tendrá que corregirla antes de usarla. Esa revisión sigue siendo parte del encargo.</p>
+  </section>
+</ArticleLayout>

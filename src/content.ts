@@ -30,7 +30,17 @@ export const whatsappNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [whatsappNews];
+export const geminiWorkspaceNews = {
+  section: 'noticias',
+  title: 'Google lleva su agente Gemini a Workspace y le abre la puerta a Claude',
+  url: `${base}noticias/gemini-agente-workspace-claude/`,
+  summary: 'El despliegue para empresas lleva a Gemini a Gmail, Docs y Chat. Google ya permite habilitar Claude y prevé incorporar modelos de OpenAI en fase de prueba.',
+  cover: 'images/gemini-agente-workspace-claude.jpg',
+  date: '2026-12-10',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
