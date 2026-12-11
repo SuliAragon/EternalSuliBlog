@@ -1,0 +1,29 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { claudeDuetNews } from '../../content';
+---
+
+<ArticleLayout entry={claudeDuetNews} description={claudeDuetNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Anthropic <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">retiró el 10 de diciembre</a> la lista de espera de Claude Duet. Su asistente ya está disponible en más de 150 países, pero España no está entre ellos. La diferencia respecto al chat de Claude es que Duet no necesita que abras una conversación para empezar: puede revisar el correo y el calendario que conectes, detectar un pendiente y adelantarte parte del trabajo.</p>
+  </section>
+
+  <section>
+    <h2>Qué hace cuando no estás delante</h2>
+    <p>Imagina que un cliente pide mover una reunión. Un chat normal espera a que le pidas ayuda con el correo. Duet puede detectar el mensaje, buscar huecos en el calendario y dejar una respuesta para que la revises. También puede empezar el día con un resumen de tus citas y pendientes, o retomar un hilo que se ha quedado sin respuesta. Son tareas que dependen de las cuentas a las que le des acceso.</p>
+    <p>Según <a href="https://support.claude.com/es/articles/17631495-comienza-con-claude-duet">la guía de Anthropic</a>, Duet usa su propio ordenador en la nube y sigue trabajando aunque cierres la aplicación. Si necesita una web sin integración directa, dispone de un navegador que puedes ver y tomar tú mismo, por ejemplo si hay que iniciar sesión. La pestaña Tareas reúne lo que está en marcha, lo que ya ha terminado y lo que necesita una decisión tuya.</p>
+    <p>Esa distinción importa si el trabajo depende de un archivo local. El ordenador en la nube no tiene acceso automático a tu disco. En el Mac puedes conceder acceso de solo lectura a archivos que elijas o permitir que el agente use tu ordenador, dos opciones distintas.</p>
+  </section>
+
+  <section>
+    <h2>Qué conviene revisar antes de darle acceso</h2>
+    <p>Puede ahorrarte el repaso de la bandeja de entrada, pero conviene separar dos permisos: leer y actuar. Un asistente puede tener información suficiente para preparar un correo sin tener permiso para enviarlo. <a href="https://claude.com/resources/articles/claude-duet-safety-privacy-and-security">Anthropic explica</a> que Duet está diseñado para pedir aprobación antes de acciones delicadas, como un pago o un borrado. Las reglas que autorices y algunas tareas programadas pueden reducir el número de confirmaciones.</p>
+    <p>Para probarlo, tiene más sentido empezar con un encargo acotado: que reúna los compromisos de una reunión y deje un borrador, sin enviarlo. Así puedes comprobar si distingue una propuesta de una fecha confirmada antes de dejarle intervenir en más conversaciones. El valor está en que revisar su trabajo lleve menos tiempo que rehacerlo.</p>
+  </section>
+
+  <section>
+    <h2>Quién puede usarlo y cuándo</h2>
+    <p>La aplicación está disponible en iPhone, Android, Mac y web para los planes Pro, Max, Ultra y Team en los países admitidos. No se incluye en el plan gratuito. En Team, <a href="https://claude.com/es/changelog/claude-duet-out-of-research-preview">la activación general está prevista para el 17 de diciembre</a>; el propietario puede adelantarla o mantenerla desactivada.</p>
+    <p>Si tu suscripción se factura en España, pagar Claude Pro no desbloquea Duet. Anthropic deja fuera por ahora al Espacio Económico Europeo, Reino Unido y Suiza. Dice que trabaja para ampliar el acceso a esas regiones, pero no ha anunciado una fecha.</p>
+  </section>
+</ArticleLayout>

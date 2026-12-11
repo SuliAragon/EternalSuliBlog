@@ -40,7 +40,17 @@ export const geminiWorkspaceNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [geminiWorkspaceNews, whatsappNews];
+export const claudeDuetNews = {
+  section: 'noticias',
+  title: "Claude Duet sale de pruebas, pero todavía no llega a España",
+  url: `${base}noticias/claude-duet-disponibilidad-espana/`,
+  summary: "El asistente de Anthropic revisa el correo y adelanta tareas incluso con el ordenador apagado.",
+  cover: 'images/claude-duet-disponibilidad-espana.jpg',
+  date: '2026-12-11',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
