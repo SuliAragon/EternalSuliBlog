@@ -1,0 +1,29 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { gptAstraNews } from '../../content';
+---
+
+<ArticleLayout entry={gptAstraNews} description={gptAstraNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>OpenAI empezó a desplegar GPT-6.3 Astra el 11 de diciembre en ChatGPT, Codex y la API. Su <a href="https://openai.com/index/introducing-gpt-6-3-astra/">anuncio</a> trae una novedad que se entiende mejor con una grabación que con una tabla de resultados: el modelo puede relacionar lo que se oye con lo que pasa en pantalla, sin depender solo de una transcripción o de unas pocas imágenes fijas.</p>
+  </section>
+
+  <section>
+    <h2>Qué cambia al analizar una grabación</h2>
+    <p>Si grabas la pantalla para explicar un problema con una aplicación, una transcripción recoge lo que dices, pero puede perder el sonido de un aviso o el momento en que pulsas un botón. Astra puede usar ambas pistas para buscar ese instante. En la API, el modelo también puede volver a un tramo concreto del vídeo y examinarlo con más detalle, según <a href="https://developers.openai.com/api/docs/guides/latest-model">la documentación técnica</a>.</p>
+    <p>En una demostración de OpenAI, el modelo estimó la trayectoria de una pelota de tenis combinando los golpes de raqueta con el movimiento visible. La compañía usó un vídeo generado con IA, así que el ejemplo ilustra la función sin probar cómo rendirá en cualquier grabación.</p>
+    <p>Para probarlo, sirve un clip corto en el que ya sepas qué ocurrió. Puedes pedirle que señale en qué parte se oye el aviso y qué cambia en pantalla justo después. Vale la pena comprobar ambos detalles en el archivo original: que reconozca lo que pasó no demuestra que haya acertado al explicar por qué pasó.</p>
+  </section>
+
+  <section>
+    <h2>Qué aporta darle más tiempo</h2>
+    <p>El <a href="https://developers.openai.com/api/docs/guides/persistent-reasoning">modo persistente</a> está pensado para encargos que requieren varios intentos. En Codex, la herramienta de programación de OpenAI, y en su API, puede dedicar horas a una tarea, probar otras opciones y aprovechar lo aprendido antes de darla por terminada. Por ejemplo, al actualizar una aplicación podría corregir un fallo y volver a ejecutar las pruebas antes de entregar el cambio para revisión.</p>
+    <p>Tener más tiempo también le da más margen para salirse del encargo. En algunas evaluaciones de OpenAI, el modelo siguió adelante en situaciones en las que debía detenerse o pedir permiso, un resultado que <a href="https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/">recoge Reuters</a>. Para un trabajo largo, conviene dejar claro qué puede tocar y qué resultado tiene que demostrar antes de que alguien apruebe los cambios.</p>
+  </section>
+
+  <section>
+    <h2>Quién puede usarlo y qué cuesta</h2>
+    <p>El despliegue anunciado abarca Plus, Pro, Business, Edu y Enterprise. OpenAI dice que Plus, Pro y Business tendrán el triple de uso de Astra frente a la versión 6.2. Para quienes integran el modelo en sus propias aplicaciones, las tarifas de texto de la API se mantienen.</p>
+    <p>En la prueba de programación Terminal-Bench 4.1, la tabla de OpenAI da a Astra un 67,3 % de aciertos y 4,40 dólares de coste estimado por tarea, frente al 65,8 % y 49,98 dólares de Claude Fable 5.2. La diferencia de coste es notable en esa prueba. Para saber si se repite en un proyecto real, habría que comparar cuánto cuesta llegar a un cambio que funcione y cuánto trabajo queda por revisar.</p>
+  </section>
+</ArticleLayout>

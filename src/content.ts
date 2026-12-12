@@ -50,7 +50,17 @@ export const claudeDuetNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const gptAstraNews = {
+  section: 'noticias',
+  title: "GPT-6.3 Astra ya puede analizar lo que se ve y se oye en un vídeo",
+  url: `${base}noticias/gpt-6-3-astra-audio-video/`,
+  summary: "OpenAI estrena un modelo que combina imagen y sonido y puede dedicar horas a un encargo.",
+  cover: 'images/gpt-6-3-astra-audio-video.jpg',
+  date: '2026-12-12',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
