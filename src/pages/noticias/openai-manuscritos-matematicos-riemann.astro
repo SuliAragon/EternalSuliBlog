@@ -1,0 +1,29 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { openaiMathNews } from '../../content';
+---
+
+<ArticleLayout entry={openaiMathNews} description={openaiMathNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>OpenAI añadió el sábado 12 de diciembre <a href="https://github.com/openai/math/blob/main/history.md#december-12-2026">doce manuscritos a su repositorio público de matemáticas</a>. Los produjo un modelo interno cuyo nombre no ha revelado la compañía. Entre los trabajos hay propuestas de demostración para la conjetura abc, la de Schanuel y una versión extendida de la hipótesis de Riemann. La novedad es que, además de los textos, hay pruebas escritas en un lenguaje que permite comprobarlas por ordenador.</p>
+  </section>
+
+  <section>
+    <h2>Por qué importa la hipótesis de Riemann</h2>
+    <p>Los números primos no aparecen a intervalos regulares. La hipótesis de Riemann habla de una función matemática que permite estudiar cómo se reparten. El manuscrito de OpenAI propone un resultado más general que, según los autores, incluye como caso particular la hipótesis clásica. La publicación abre su método a revisión; por sí sola no establece que OpenAI haya sido la primera en resolver el problema.</p>
+    <p>Los doce textos están agrupados en tres familias de resultados. Ocho se ocupan de la trascendencia, que estudia qué números o relaciones escapan a las ecuaciones algebraicas. Otros tres tratan problemas sobre soluciones de ecuaciones y uno desarrolla la propuesta de Riemann.</p>
+    <p>El propio historial del repositorio señala que el matemático Levent Alpöge había anunciado el 7 de diciembre resultados sobre varios de estos problemas obtenidos con un colega y con ayuda de Claude. OpenAI presenta esta entrega como un enfoque distinto. La prioridad y la validez de los argumentos son dos preguntas separadas.</p>
+  </section>
+
+  <section>
+    <h2>Qué han comprobado por ahora</h2>
+    <p>Una explicación en un PDF puede sonar convincente y saltarse un paso decisivo. En <a href="https://lean-lang.org/doc/reference/latest/ValidatingProofs/">Lean</a>, un asistente de demostración, el argumento se traduce a reglas que un programa puede comprobar. Si la prueba pasa, se verifica que la conclusión escrita en ese lenguaje se deduce de los supuestos declarados. La comprobación no valida por sí sola todo lo que cuenta el PDF.</p>
+    <p>El matemático <a href="https://math.mit.edu/~drew/erh/">Andrew Sutherland, del MIT</a>, publicó que sus comprobaciones de la versión formal de Riemann extendida pasaron. <a href="https://www.math.uwaterloo.ca/~mrubinst/openai_erh/">Michael Rubinstein, de la Universidad de Waterloo</a>, informó de otra verificación favorable. Ambos distinguen ese resultado de revisar si el enunciado comprobado expresa exactamente la hipótesis que se anuncia. Tampoco significa que se hayan revisado los doce manuscritos.</p>
+  </section>
+
+  <section>
+    <h2>Qué falta por aclarar</h2>
+    <p>OpenAI describe <a href="https://github.com/openai/math#readme">la colección</a> como material de investigación sin pulir. Hay trabajos en distintas fases de verificación, y el historial conserva correcciones y retiradas. Para quienes investigan estos problemas, tener el texto y sus archivos de prueba permite intentar repetir las comprobaciones y señalar un punto concreto si encuentran una discrepancia.</p>
+    <p>El siguiente paso es que especialistas comparen los enunciados formales con los que se quieren demostrar y expliquen qué aporta cada argumento respecto a los anteriores. Esa revisión dirá hasta dónde llegan los resultados.</p>
+  </section>
+</ArticleLayout>

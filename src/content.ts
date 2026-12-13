@@ -60,7 +60,17 @@ export const gptAstraNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const openaiMathNews = {
+  section: 'noticias',
+  title: "OpenAI publica 12 manuscritos matemáticos generados con IA",
+  url: `${base}noticias/openai-manuscritos-matematicos-riemann/`,
+  summary: "Dos comprobaciones externas revisan la prueba formal de Riemann extendida.",
+  cover: 'images/openai-manuscritos-matematicos-riemann.jpg',
+  date: '2026-12-13',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
