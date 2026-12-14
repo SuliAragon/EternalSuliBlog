@@ -1,0 +1,23 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { koreaAIForAllNews } from '../../content';
+---
+
+<ArticleLayout entry={koreaAIForAllNews} description={koreaAIForAllNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Corea del Sur presentó este lunes en Seúl <a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793650&amp;pWise=mSub&amp;pWiseSub=C3">«IA para todos»</a>, un programa que reúne a tres asistentes gratuitos desarrollados por empresas del país. Abrirán el 15 de diciembre a las 10:00, hora local. Habrá acceso desde la web y el móvil, pero la diferencia está en que, según el proveedor, también se podrá hablar con la IA por teléfono, escribirle un SMS o encontrarla en el televisor.</p>
+  </section>
+  <section>
+    <h2>Tres asistentes, tres formas de entrar</h2>
+    <p><a href="https://ai4all.go.kr/page/service?tab=all">El portal oficial</a> explica qué ofrece cada empresa. A.ll, de SK Telecom, recibe llamadas y mensajes en un número propio. La compañía mostró cómo el asistente puede llamar en nombre de la persona que lo usa o ayudarle a conseguir un certificado público. Para ejecutar determinadas gestiones, el servicio incorpora pasos de identificación y aprobación.</p>
+    <p>El asistente de Kakao funciona dentro de KakaoTalk, sin instalar otra aplicación. La empresa lo presentó con funciones para consultar y reservar billetes de KTX, el tren de alta velocidad, y para recibir avisos sobre ayudas públicas. EeumCube, de KT, reúne asistentes especializados en siete ámbitos, entre ellos educación, vivienda y bienestar social. Se podrá acceder por teléfono, aplicación y la televisión de KT.</p>
+    <p>El portal pone otro ejemplo: alguien joven puede preguntar en KakaoTalk si cumple los requisitos para una ayuda al alquiler. La idea es que el asistente indique qué condiciones debe comprobar y qué documentos preparar. La respuesta del chat orienta; la administración sigue siendo quien concede la ayuda.</p>
+    <p>La diferencia se ve al planear un viaje: una cosa es que un chat explique dónde consultar un horario y otra que ayude a localizar un tren y tramitar la reserva. Si el servicio permite dar ese paso, importa que se vea en qué momento la IA solo está buscando opciones y cuándo hace falta revisar y confirmar los datos.</p>
+  </section>
+  <section>
+    <h2>Qué se pondrá a prueba en diciembre</h2>
+    <p>El Gobierno respalda un lanzamiento dirigido a la población surcoreana y basado en modelos desarrollados en el país. <a href="https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/">Reuters</a> recoge que se plantea como alternativa a servicios extranjeros como ChatGPT. La apuesta para llegar a más gente pasa por usar canales que ya conoce: quien no se maneje con una aplicación nueva puede empezar por una llamada.</p>
+    <p>Del 15 al 30 de diciembre habrá un <a href="https://ai4all.go.kr/page/press/notice">programa de participación ciudadana</a>. Un grupo de 80 personas revisará errores, sesgos y problemas de seguridad. El público también podrá compartir ejemplos que le hayan resultado útiles. El periodo sirve para recoger opiniones tras la apertura y no es una fecha anunciada de cierre del servicio.</p>
+    <p>El Ministerio de Ciencia y Tecnología prevé además <a href="https://m.korea.kr/news/policyNewsView.do?newsId=148977912&amp;pWise=mSub&amp;pWiseSub=C5">organizar sesiones de formación</a> para que personas mayores y personas con discapacidad puedan probar los asistentes. Queda por ver en qué gestiones una llamada o un mensaje ahorran pasos y en cuáles seguirá haciendo falta recurrir al canal habitual.</p>
+  </section>
+</ArticleLayout>

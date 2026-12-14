@@ -70,7 +70,17 @@ export const openaiMathNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const koreaAIForAllNews = {
+  section: 'noticias',
+  title: "Corea del Sur presenta una IA gratuita que se puede usar por teléfono",
+  url: `${base}noticias/corea-sur-ia-para-todos/`,
+  summary: "Tres asistentes con respaldo público llegan el 15 de diciembre por teléfono, mensajería y televisión.",
+  cover: 'images/corea-sur-ia-para-todos.jpg',
+  date: '2026-12-14',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
