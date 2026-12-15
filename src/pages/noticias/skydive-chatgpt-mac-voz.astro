@@ -1,0 +1,25 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { skydiveNews } from '../../content';
+---
+
+<ArticleLayout entry={skydiveNews} description={skydiveNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>OpenAI <a href="https://openai.com/index/meet-skydive/">presentó Skydive el 14 de diciembre</a>, un modo de la aplicación de ChatGPT para Mac que puede usar las ventanas que tienes abiertas. Con permiso para ver la pantalla e interactuar con las aplicaciones, el asistente puede pulsar botones, escribir y cambiar de ventana. Puedes darle instrucciones en voz alta o por escrito, ver qué hace y corregir el rumbo sin esperar a que termine.</p>
+  </section>
+  <section>
+    <h2>De señalar un botón a pulsarlo</h2>
+    <p>Imagina que estás preparando una presentación y quieres que todas las imágenes tengan el mismo ancho. En vez de describirle a un chat dónde están los controles, puedes pedirle que te señale en pantalla la opción de tamaño. También puedes pedirle que haga el ajuste. Si ves que ha seleccionado la imagen equivocada, puedes pararlo y señalarle cuál quieres modificar.</p>
+    <p>La diferencia con el sistema anterior es que el modelo recibe vídeo continuo del escritorio en lugar de ir pidiendo capturas sueltas después de cada acción. Puede empezar a trabajar mientras aún le explicas el encargo. En una prueba de tareas de escritorio, OpenAI dice que el tiempo pasó de unos once minutos a unos dos con una precisión parecida. Es una comparación con su herramienta anterior en esas pruebas, no una garantía de que cualquier tarea se resuelva así de rápido.</p>
+  </section>
+  <section>
+    <h2>Qué ve y cuándo conviene intervenir</h2>
+    <p>El vídeo abarca lo que se ve en el escritorio, no solo el documento que mencionas. Si tienes a la vista un correo privado o una notificación, pueden quedar dentro de lo que recibe el asistente. <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">La guía de OpenAI</a> distingue el permiso para ver la pantalla del que permite tocar los controles. El micrófono solo hace falta si quieres hablarle.</p>
+    <p>OpenAI afirma que no guarda el vídeo de la pantalla ni el audio del micrófono. Si sus controles detectan un problema, sí puede conservar una transcripción, un resumen escrito de lo que había en pantalla y un registro de las acciones. La empresa dice que el asistente se detiene para pedir revisión antes de ciertas acciones, como enviar mensajes o borrar archivos de forma permanente. Mover el ratón o teclear puede interrumpir al asistente, pero la guía advierte de que algunas acciones pueden seguir y de que el puntero puede volver a su control. Para acabar una tarea en curso, indica usar el botón de parada.</p>
+  </section>
+  <section>
+    <h2>Quién puede probarlo</h2>
+    <p>El lanzamiento empieza en macOS. En España está disponible con una plaza Premium de ChatGPT Business. Las cuentas Pro quedan fuera por ahora en el Espacio Económico Europeo, Reino Unido y Suiza. Plus tampoco lo incluye en este lanzamiento. OpenAI dice que trabaja para ampliar el acceso de Pro y llevarlo a Windows, sin dar una fecha concreta en el anuncio.</p>
+    <p>Skydive usa la misma cuota que ChatGPT Work y Codex. Según la guía, el tiempo en que se queda escuchando también cuenta, aunque no estés hablando. Dejar el micrófono abierto entre encargos consume parte de esa cuota.</p>
+  </section>
+</ArticleLayout>

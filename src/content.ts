@@ -80,7 +80,17 @@ export const koreaAIForAllNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const skydiveNews = {
+  section: 'noticias',
+  title: "ChatGPT estrena Skydive para manejar el Mac por voz",
+  url: `${base}noticias/skydive-chatgpt-mac-voz/`,
+  summary: "La herramienta ve la pantalla en directo y puede hacer clic mientras le hablas. En España llega a Business Premium.",
+  cover: 'images/skydive-chatgpt-mac-voz.jpg',
+  date: '2026-12-15',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
