@@ -1,0 +1,23 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { lyriaNews } from '../../content';
+---
+
+<ArticleLayout entry={lyriaNews} description={lyriaNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Google DeepMind <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">presentó Lyria 4 el 15 de diciembre</a>. Su nuevo modelo de música puede tomar como punto de partida una melodía tarareada, una guitarra grabada o un ritmo de batería. La novedad está en lo que puedes hacer después de escuchar el resultado: cambiar un fragmento, sustituir un instrumento o reescribir una línea sin tener que pedir otra canción entera.</p>
+  </section>
+  <section>
+    <h2>De un tarareo a una canción que puedes retocar</h2>
+    <p>Antes de generar el audio, Lyria 4 propone un esquema con la duración de las secciones, el ritmo, los instrumentos y, si la canción lleva voz, la letra. Puedes revisar ese plan antes de que suene una nota. Según Google, el modelo admite piezas de entre 45 segundos y cinco minutos.</p>
+    <p>Imagina que grabas con el móvil una melodía para la cabecera de un vídeo. En <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/">Flow Music</a> puedes usar ese tarareo como referencia para una pista instrumental. Si el estribillo funciona pero la batería distrae, puedes pedir otro ritmo para esa parte. También puedes exportar pistas separadas, como el bajo y la voz, para seguir trabajando con ellas en un programa de edición de audio.</p>
+    <p>Editar un tramo y separar las pistas son dos cosas distintas. Si la entrada del estribillo llega demasiado pronto, puedes rehacer ese fragmento. Si lo que quieres es bajar el volumen del bajo durante toda la canción, puedes exportarlo por separado y ajustar el nivel en el editor sin tocar la voz ni la batería.</p>
+    <p>El modelo permite además reescribir o traducir letras intentando mantener la melodía. Google reconoce que aún le cuestan algunos retoques muy cortos en mezclas densas, los ajustes finos de volumen y otros detalles de mezcla, y la pronunciación en ciertos idiomas. Conviene escuchar el resultado antes de dar por buena una línea nueva.</p>
+  </section>
+  <section>
+    <h2>Dónde se puede usar y qué cambia según la herramienta</h2>
+    <p>Flow Music es la herramienta que Google presenta para componer y editar por partes. La aplicación de Gemini recibe una versión preliminar para suscriptores elegibles de Google AI Ultra; la edición y el acceso más amplio quedan para los próximos meses. En Google AI Studio y la API de Gemini se puede generar y editar música, pero por ahora las referencias que se pueden subir por la API son instrumentales. La opción de subir voz depende del producto y de la región.</p>
+    <p>YouTube incorpora el modelo a Dream Track para crear música para vídeos, primero con un despliegue en Shorts y más adelante en Studio, según el anuncio. Poder generar música en una de esas herramientas no significa que todas tengan las mismas opciones para retocar una pista.</p>
+    <p>Google afirma que cada pista generada o editada con Lyria 4 lleva una marca de agua inaudible, <a href="https://deepmind.google/technologies/synthid/">SynthID</a>, que permite comprobar su procedencia. La marca ayuda a identificar el uso del modelo; no resuelve por sí sola si tienes permiso para usar una grabación ajena como punto de partida.</p>
+  </section>
+</ArticleLayout>

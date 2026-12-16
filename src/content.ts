@@ -90,7 +90,17 @@ export const skydiveNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const lyriaNews = {
+  section: 'noticias',
+  title: "Google lanza Lyria 4: una IA para crear y retocar canciones por partes",
+  url: `${base}noticias/lyria-4-google-musica-edicion/`,
+  summary: "El modelo llega a Flow Music y permite usar una grabación propia y cambiar partes de una canción sin generarla de nuevo.",
+  cover: 'images/lyria-4-google-musica-edicion.jpg',
+  date: '2026-12-16',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
