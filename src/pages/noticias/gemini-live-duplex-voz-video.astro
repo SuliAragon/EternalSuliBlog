@@ -1,0 +1,22 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { duplexNews } from '../../content';
+---
+
+<ArticleLayout entry={duplexNews} description={duplexNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Google DeepMind <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">presentó el 16 de diciembre</a> Gemini Live Duplex 1, un modelo que puede seguir escuchándote y viendo lo que le enseñas mientras te responde. Google lo lanzó junto a Gemini Live 1, que mejora las conversaciones por voz de la aplicación móvil. Los nombres se parecen, pero la conversación simultánea se estrena en otro sitio: Google AI Studio.</p>
+  </section>
+  <section>
+    <h2>Qué cambia cuando nadie tiene que esperar su turno</h2>
+    <p>En muchos asistentes de voz, un «sí» mientras suena la respuesta basta para cortarla. Duplex intenta distinguir ese gesto de una interrupción de verdad. Puede dejarte seguir cuando haces una pausa, dar una señal breve de que está escuchando o cederte la palabra cuando le cambias la pregunta. También puede tomar la iniciativa e interrumpirte. Eso puede venir bien si buscas comentarios durante un ensayo, pero sobrar si primero quieres terminar de explicar la idea.</p>
+    <p>Imagina que ensayas una presentación y compartes la pantalla con permiso. Mientras Gemini comenta la primera diapositiva, pasas a la segunda y le pides que se fije en una gráfica. El modelo puede seguir recibiendo el vídeo mientras habla y ajustar su respuesta al cambio. No necesitas esperar a que acabe para mostrarle lo siguiente. Con la cámara, la misma idea sirve para enseñarle cómo va quedando un dibujo mientras lo comentáis.</p>
+    <p>Google mostró al modelo intentando adivinar un dibujo a medida que aparecían trazos nuevos. Esa demostración ayuda a ver la diferencia: la información visual cambia durante la respuesta, en lugar de quedar congelada en una captura. Que la conversación parezca más natural no garantiza que el modelo interprete bien lo que ve.</p>
+  </section>
+  <section>
+    <h2>Qué puedes probar en el móvil y qué queda en AI Studio</h2>
+    <p>Google ofrece ambos modelos en <a href="https://aistudio.google.com/">Google AI Studio</a> y mediante una API para que los desarrolladores los integren en sus propias aplicaciones. Por ejemplo, una herramienta de formación podría comentar una práctica mientras el alumno la realiza. El que se está desplegando en Gemini Live para móviles es Gemini Live 1. También admite cámara y pantalla compartida, pero el anuncio no confirma que Duplex llegue a esa aplicación ni da una fecha para ello.</p>
+    <p>El idioma importa. Google presenta Live 1 como un modelo para asistentes en más de 70 idiomas. En cambio, la <a href="https://deepmind.google/models/model-cards/gemini-live-duplex-1/">ficha de Duplex 1</a> dice que está optimizado sobre todo para inglés: el rendimiento, la consistencia y la calidad de la voz pueden variar en otros idiomas. La ficha también advierte de errores y retrasos ocasionales.</p>
+    <p>Si lo pruebas en español, un buen comienzo es compartir una sola ventana y comprobar si entiende un «vale» sin pararse y una corrección sin seguir por su cuenta. Hazlo con algo que puedas comprobar tú, como una diapositiva sin datos privados. Así puedes valorar por separado si la conversación fluye y si el comentario sobre lo que le enseñas es acertado.</p>
+  </section>
+</ArticleLayout>

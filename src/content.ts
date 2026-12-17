@@ -100,7 +100,17 @@ export const lyriaNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const duplexNews = {
+  section: 'noticias',
+  title: "Google presenta un Gemini que escucha y ve mientras te responde",
+  url: `${base}noticias/gemini-live-duplex-voz-video/`,
+  summary: "Gemini Live Duplex 1 conversa por voz sin esperar turnos y sigue viendo la cámara o la pantalla cuando habla.",
+  cover: 'images/gemini-live-duplex-voz-video.jpg',
+  date: '2026-12-17',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
