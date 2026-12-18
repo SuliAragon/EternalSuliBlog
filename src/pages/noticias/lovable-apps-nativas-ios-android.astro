@@ -1,0 +1,22 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { lovableMobileNews } from '../../content';
+---
+
+<ArticleLayout entry={lovableMobileNews} description={lovableMobileNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Lovable <a href="https://lovable.dev/blog/native-mobile-apps-in-lovable">anunció el 17 de diciembre</a> que su herramienta de IA ya permite crear aplicaciones instalables para iPhone y Android a partir de una descripción. Hasta ahora, su generador se centraba en aplicaciones web. Con la nueva opción, el usuario puede probar lo que ha creado en un teléfono y preparar el envío a las tiendas desde el mismo proyecto.</p>
+  </section>
+  <section>
+    <h2>De la descripción a una prueba en el móvil</h2>
+    <p>Imagina que quieres llevar el inventario de una tienda pequeña. Puedes pedir una pantalla para registrar productos con una foto y otra para consultar las existencias. Lovable genera una app para los dos sistemas con una misma base de código, usando Expo y React Native. La aplicación puede usar la cámara, solicitar permisos y recibir notificaciones, según las funciones que le pidas. El resultado se instala como una app, en vez de abrir la web en el navegador.</p>
+    <p>Si ya tienes una aplicación web en Lovable, puedes añadir una versión móvil al proyecto para que ambas compartan las cuentas y la base de datos. Así, un producto que das de alta con el móvil puede aparecer también en la web. El <a href="https://community.lovable.app/updates/e30b4b26-90e3-43a4-abc0-26d3bdc1b227">aviso de lanzamiento</a> aclara que esta opción requiere que el proyecto web use TanStack, la base técnica más reciente de Lovable.</p>
+    <p>La vista previa permite recorrer las pantallas desde el navegador antes de instalar nada. Para comprobar cómo responde la cámara o qué ocurre si alguien deniega un permiso, conviene probarlo en un teléfono. En Android se puede descargar una versión de prueba mediante un código QR. En iPhone, Lovable la envía a TestFlight, el servicio de pruebas de Apple, y hace falta una cuenta del programa de desarrolladores.</p>
+  </section>
+  <section>
+    <h2>Publicar sigue siendo otro paso</h2>
+    <p>Lovable puede preparar el icono, las capturas y el texto de la ficha. Para el <a href="https://docs.lovable.dev/features/mobile-apps-app-store">App Store</a>, compila y firma la aplicación y la sube a App Store Connect. Después, su responsable la envía a revisión. Para <a href="https://docs.lovable.dev/features/mobile-apps-google-play">Google Play</a>, prepara el paquete que el usuario descarga y sube a Play Console. Que el archivo esté listo no significa que la tienda lo haya aprobado.</p>
+    <p>La herramienta también puede señalar posibles problemas antes del envío. Aun así, quien publica debe comprobar que la descripción coincide con lo que hace la app, que las pantallas funcionan y que la información de privacidad refleja los datos que se recogen. En el ejemplo del inventario, eso incluye verificar si la app explica por qué pide la cámara y si deja registrar un producto sin hacer una foto.</p>
+    <p>La función está incluida en los planes de Lovable y usa sus créditos habituales. Hasta el 31 de diciembre, Lovable ofrece hasta 20 créditos para esa primera petición, una vez por espacio de trabajo, fuera del modo Goal y salvo en Enterprise. La mejora acorta el camino para probar una idea en iOS y Android. Las pruebas en cada dispositivo y el visto bueno de cada tienda siguen siendo pasos aparte.</p>
+  </section>
+</ArticleLayout>

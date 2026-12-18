@@ -110,7 +110,17 @@ export const duplexNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const lovableMobileNews = {
+  section: 'noticias',
+  title: "Lovable ya permite crear apps para iPhone y Android con IA",
+  url: `${base}noticias/lovable-apps-nativas-ios-android/`,
+  summary: "El generador de webs da el salto a las apps instalables. Probarlas y publicarlas sigue siendo distinto en cada tienda.",
+  cover: 'images/lovable-apps-nativas-ios-android.jpg',
+  date: '2026-12-18',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
