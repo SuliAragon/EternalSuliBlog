@@ -1,0 +1,22 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { heliumNews } from '../../content';
+---
+
+<ArticleLayout entry={heliumNews} description={heliumNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Google <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">presentó Gemini Helium el 18 de diciembre</a> como su nuevo modelo para tareas que se hacen a menudo y que requieren varios pasos. El despliegue incluye la aplicación de Gemini, también para quienes no pagan. La diferencia es que, en un chat gratuito, la aplicación decide cuándo utilizarlo. No todas las respuestas del modo automático salen de Helium.</p>
+  </section>
+  <section>
+    <h2>Qué cambia cuando abres Gemini</h2>
+    <p>Según la <a href="https://support.google.com/gemini/answer/18648722">ayuda de Gemini</a>, en los chats sin suscripción el modo Auto puede escoger Helium o un modelo más ligero. Las cuentas con un plan de Google AI pueden elegir Helium directamente y, cuando lo seleccionan, ajustar cuánto razonamiento dedica a una petición. La ayuda distingue los chats de la sección Tareas, donde Helium también figura para las cuentas gratuitas.</p>
+    <p>Por ejemplo, puedes pasarle las notas de una reunión y pedirle que separe lo acordado, quién se encarga de cada cosa y qué fechas siguen sin confirmar. En modo Auto, Google decide qué modelo responde a esa petición. Antes de usar el resumen, compáralo con las notas: si nadie se comprometió a entregar algo el viernes, esa fecha debe seguir pendiente aunque la respuesta suene convincente. Si comparas el resultado con una prueba de hace una semana, no puedes dar por hecho que la diferencia venga de Helium: el modo automático no siempre usa el mismo modelo.</p>
+    <p>El acceso tampoco es idéntico en todos los productos. Helium se está desplegando en Google AI Studio y Antigravity, además de la API. Para el Modo IA del buscador, Google lo anunció para suscriptores de Google AI Pro y Ultra. En Workspace solo llegará a funciones y suscripciones elegibles.</p>
+  </section>
+  <section>
+    <h2>Por qué importa cuánta respuesta genera</h2>
+    <p>En la API, que permite integrar el modelo en otras aplicaciones, Google anunció un precio de 1,50 dólares por millón de tokens de entrada y 7,50 por millón de salida. Un token es un fragmento de texto que el sistema cuenta para medir el uso. La factura por tarea depende de cuántos fragmentos procesa y genera el modelo, no solo de la tarifa por millón.</p>
+    <p>Google dice que, en su comparación, Helium igualó con la configuración de razonamiento predeterminada la mejor puntuación de Gemini Hydrogen usando más de un 40 % menos de tokens de salida. En sus pruebas internas de programación estimó un ahorro del 20 % al 30 % con razonamiento medio. Son resultados de esas pruebas, no descuentos que se apliquen por igual a cualquier aplicación. El nivel de razonamiento y la longitud de la respuesta también influyen.</p>
+    <p>Para un equipo que clasifica cientos de consultas al día, incluso una pequeña diferencia por operación puede importar. La comparación útil es probar ambos modelos con el mismo conjunto de ejemplos y medir cuánto tardan, cuánto cuestan y cuántas respuestas hay que corregir. Una respuesta más breve ahorra texto; si omite un dato necesario y hay que repetir la petición, parte de ese ahorro desaparece.</p>
+  </section>
+</ArticleLayout>

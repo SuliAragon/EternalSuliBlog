@@ -120,7 +120,17 @@ export const lovableMobileNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const heliumNews = {
+  section: 'noticias',
+  title: "Google lanza Gemini Helium y lo incorpora al modo gratuito",
+  url: `${base}noticias/gemini-helium-uso-precio/`,
+  summary: "Las cuentas gratuitas lo reciben en modo automático. En la API, Google busca reducir el coste por tarea.",
+  cover: 'images/gemini-helium-uso-precio.jpg',
+  date: '2026-12-19',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
