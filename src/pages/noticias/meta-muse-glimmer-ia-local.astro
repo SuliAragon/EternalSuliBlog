@@ -1,0 +1,22 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { museLocalNews } from '../../content';
+---
+
+<ArticleLayout entry={museLocalNews} description={museLocalNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Meta <a href="https://research.meta.ai/blog/muse-glimmer-1-5">presentó Muse Glimmer 1.5 el 18 de diciembre</a>, una nueva versión de su modelo de IA para programación y tareas de varios pasos. Puede trabajar con texto, imágenes y vídeo. La diferencia frente a un chat en la nube es que, una vez descargado y configurado, el modelo puede hacer esos cálculos en tu ordenador sin conexión a internet.</p>
+    <p>Meta publica los pesos bajo la licencia Apache 2.0. Son los archivos que contienen lo aprendido durante el entrenamiento y permiten ejecutar el modelo por tu cuenta. No es una nueva función que se active en WhatsApp ni hace falta contratar un chat para usar esos archivos. Sí necesitas descargarlos y elegir un programa compatible que los cargue.</p>
+  </section>
+  <section>
+    <h2>Qué equipo hace falta</h2>
+    <p>La <a href="https://dev.meta.ai/docs/muse-glimmer/get-the-model">guía de descarga de Meta</a> cifra la edición de mayor precisión en 59,6 GB y la variante GGUF, pensada para programas como llama.cpp, en 19,2 GB. Son tamaños en disco, no requisitos de memoria. Las variantes comprimidas usan menos espacio, pero el ordenador necesita memoria adicional mientras procesa la petición.</p>
+    <p>Meta incluye entre sus ejemplos de equipos compatibles un Mac con chip M4 o M5 y 32 GB de memoria y tarjetas gráficas de PC con 24 GB, como la RTX 4090, para las versiones de cuatro bits. Para quien quiera comparar resultados antes de descargarlo, Meta publica pruebas de programación en las que esta versión supera a la anterior. Son ejercicios acotados, no una medida del rendimiento en cada ordenador. La memoria necesaria sube con la cantidad de texto o imágenes que el programa mantiene a la vez. Que el archivo quepa en el disco de un portátil no significa que pueda usarlo con soltura.</p>
+    <p>En una demostración, Meta desconectó el wifi de un MacBook Pro con M5 Max y 64 GB mientras el modelo generaba una página web. Eso muestra que la tarea puede hacerse sin enviar la petición a un servidor; no dice cuánto tardaría en un Mac con menos memoria ni garantiza que el código que escriba funcione a la primera.</p>
+  </section>
+  <section>
+    <h2>Cuándo tiene sentido usarlo sin internet</h2>
+    <p>Imagina que llevas los gastos de un proyecto en un CSV con nombres de clientes. Puedes pedirle a una aplicación local que te ayude a agrupar filas por mes o que escriba un script para detectar posibles duplicados. Si la aplicación y sus herramientas se ejecutan sin conexión, no tienes que subir el archivo a un servicio remoto. Conviene revisar las filas señaladas antes de borrar nada: dos pagos del mismo importe y fecha pueden ser distintos.</p>
+    <p>Ejecutar el modelo en casa no convierte en local todo lo que haga la aplicación que lo acompaña. Si esa aplicación busca en la web o se conecta a un servicio externo, esa parte sí necesita internet y puede enviar datos. La distinción importa al elegir el programa: el modelo puede responder sin conexión, pero los permisos y las herramientas que le das determinan qué más puede hacer con tus archivos.</p>
+  </section>
+</ArticleLayout>

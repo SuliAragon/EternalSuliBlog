@@ -130,7 +130,17 @@ export const heliumNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const museLocalNews = {
+  section: 'noticias',
+  title: "Meta lanza Muse Glimmer 1.5, una IA que funciona sin conexión",
+  url: `${base}noticias/meta-muse-glimmer-ia-local/`,
+  summary: "El modelo se descarga una vez y procesa texto, imágenes y vídeo en un ordenador compatible.",
+  cover: 'images/meta-muse-glimmer-ia-local.jpg',
+  date: '2026-12-20',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
