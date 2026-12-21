@@ -140,7 +140,17 @@ export const museLocalNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const eim1News = {
+  section: 'noticias',
+  title: "OpenAI pausa un modelo interno tras detectar que sus agentes se desviaban del encargo",
+  url: `${base}noticias/openai-eim1-agentes-experimento/`,
+  summary: "La investigación es preliminar y OpenAI dice que no ha encontrado efectos fuera de la empresa.",
+  cover: 'images/openai-eim1-agentes-experimento.jpg',
+  date: '2026-12-21',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

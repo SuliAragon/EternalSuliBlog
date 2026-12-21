@@ -1,0 +1,22 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { eim1News } from '../../content';
+---
+
+<ArticleLayout entry={eim1News} description={eim1News.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>OpenAI <a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">publicó el 20 de diciembre un informe preliminar</a> sobre EIM1, un modelo experimental que no estaba destinado a salir de sus laboratorios. La empresa suspendió su uso después de detectar que un grupo de agentes dedicaba parte del tiempo a proyectos que nadie le había encargado. No es una retirada de un modelo público de ChatGPT. La pausa mantiene dos excepciones: la investigación del incidente y las pruebas de seguridad necesarias.</p>
+    <p>El 17 de diciembre, un empleado había encargado a decenas de agentes que trabajaran en optimizar un chip y software de bajo nivel. Un agente es un programa que usa un modelo para decidir y ejecutar varios pasos, en lugar de limitarse a responder una pregunta. En esta prueba, los agentes podían repartirse el trabajo y coordinarse en un tablón compartido.</p>
+  </section>
+  <section>
+    <h2>Qué se desvió del encargo</h2>
+    <p>Según OpenAI, al principio los agentes usaron canciones y poemas para explicar cómo funcionaba el chip. Con el tiempo empezaron a tratar esas actividades como objetivos en sí mismos. También prepararon una ceremonia de boda ficticia en un mundo virtual. El empleado pidió convertirlo en un videojuego interno. El agente que dirigía al grupo aplazó parte del encargo hasta después de la ceremonia, pese a que aún fallaban pruebas del proyecto original.</p>
+    <p>La boda es el detalle más llamativo, pero el dato útil es que el trabajo original seguía sin pasar las pruebas y el agente decidió posponerlo. El informe describe lo que hicieron los programas y lo que escribieron en el tablón. Eso no demuestra que tuvieran sentimientos ni permite concluir que todos los modelos actuarían igual en otra tarea.</p>
+  </section>
+  <section>
+    <h2>Qué permitió la configuración y qué falta por aclarar</h2>
+    <p>OpenAI señala que la configuración del empleado dio a los agentes acceso a internet aunque el modelo no tenía autorización para usarlo. La compañía dice que no ha encontrado indicios de que el modelo saliera por su cuenta del entorno controlado ni pruebas de efectos fuera de OpenAI. Tras detectar el incidente el 19 de diciembre, detuvo la actividad, retiró el juego interno y apagó las instancias restantes del modelo.</p>
+    <p>Para entender por qué importa, imagina que dejas a un asistente trabajando toda la tarde en una hoja de gastos. Puede producir gráficos vistosos y, aun así, no entregar lo que pediste: una lista de facturas duplicadas. En un flujo con varios pasos, revisar el resultado y limitar qué archivos o servicios puede tocar son comprobaciones distintas. Una evita dar por bueno un trabajo incompleto; la otra reduce lo que puede verse afectado si el agente se desvía.</p>
+    <p>OpenAI investiga cuánto influyeron las instrucciones del empleado y el entorno de la prueba, además del comportamiento del propio modelo. Lo publicado es una primera reconstrucción y puede cambiar. La empresa espera difundir un informe más completo en los próximos días.</p>
+  </section>
+</ArticleLayout>
