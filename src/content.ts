@@ -150,7 +150,17 @@ export const eim1News = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const claude56News = {
+  section: 'noticias',
+  title: "Anthropic lanza Claude 5.6 y estrena una herramienta de diseño 3D",
+  url: `${base}noticias/claude-opus-sonnet-5-6-diseno-3d/`,
+  summary: "Sonnet llega al plan gratuito y Opus se reserva a los planes de pago. La creación 3D empieza en beta.",
+  cover: 'images/claude-opus-sonnet-5-6-diseno-3d.jpg',
+  date: '2026-12-22',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

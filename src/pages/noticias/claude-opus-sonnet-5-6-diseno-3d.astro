@@ -1,0 +1,23 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { claude56News } from '../../content';
+---
+
+<ArticleLayout entry={claude56News} description={claude56News.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Anthropic <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">presentó el 21 de diciembre Claude Opus 5.6 y Sonnet 5.6</a>. Los dos modelos mejoran a sus antecesores en programación y análisis, según la compañía, y prestan más atención a los detalles visuales de los documentos y las interfaces. El cambio no se limita a las suscripciones: Sonnet 5.6 es ahora el modelo predeterminado del chat gratuito.</p>
+    <p>Opus, la opción para trabajos más complejos, está disponible en los planes de pago. Ambos llegan también a Claude Code para esos planes. En las cuentas Enterprise, la <a href="https://claude.com/es/changelog/claude-opus-5-6-and-sonnet-5-6">documentación del lanzamiento</a> indica que inicialmente están desactivados y que será el propietario de la organización quien pueda habilitarlos.</p>
+    <p>En una prueba de Anthropic, Sonnet 5.6 aplicó correctamente 1.048 cambios señalados en unas diapositivas, mientras que Sonnet 5.5 dejó 44 sin corregir. Era una presentación preparada para el experimento, no una garantía de que el modelo detecte cualquier error en una presentación real.</p>
+  </section>
+  <section>
+    <h2>De una descripción a un objeto en tres dimensiones</h2>
+    <p>Con el lanzamiento llega <a href="https://claude.com/resources/articles/claude-3d-builds">Claude 3D Builds</a>, una función en beta. Permite generar una pieza a partir de una descripción, verla desde distintos ángulos y modificarla en la conversación. No es lo mismo que pedir una imagen de la pieza: lo que obtienes es una geometría que puedes exportar para trabajar en otro programa.</p>
+    <p>Por ejemplo, alguien que quiera ordenar los cables de su escritorio puede indicar el espacio disponible, el grosor de los cables y dónde deben pasar. Podría comprobar las medidas del organizador en pantalla y pedir un cambio antes de imprimirlo, en lugar de comenzar desde cero en una herramienta de diseño asistido por ordenador.</p>
+    <p>La <a href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds">ayuda de Claude</a> limita esta beta a Pro, Max y Ultra y confirma que cada diseño consume más cuota que una conversación normal. Ofrece archivos STL, 3MF y STEP en los diseños compatibles. También advierte de que las pruebas físicas son simulaciones aproximadas: que una pieza las supere no significa que resista las condiciones reales. En el caso de un objeto cuya rotura pueda causar daños, hace falta una revisión cualificada.</p>
+  </section>
+  <section>
+    <h2>El precio se mantiene, pero cambian algunas reglas</h2>
+    <p>En la API de Anthropic, Sonnet sigue costando 2 dólares por millón de tokens de entrada y 10 por millón de salida. Opus cuesta 4 y 20 dólares, respectivamente. Estas tarifas miden fragmentos de información; no equivalen a un precio fijo por tarea ni a la cuota de mensajes de una suscripción.</p>
+    <p>Anthropic incorpora además <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">restricciones sobre ciertas investigaciones de IA</a>, como el preentrenamiento de modelos de lenguaje con Opus. La compañía explica que algunas peticiones pueden trasladarse a una versión anterior o rechazarse y reconoce que los controles pueden bloquear trabajos legítimos por error. La limitación no está dirigida a toda la programación ni a todo el aprendizaje automático.</p>
+  </section>
+</ArticleLayout>
