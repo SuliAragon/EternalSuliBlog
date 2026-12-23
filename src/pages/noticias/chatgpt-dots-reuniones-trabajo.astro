@@ -1,0 +1,23 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { dotsMeetingsNews } from '../../content';
+---
+
+<ArticleLayout entry={dotsMeetingsNews} description={dotsMeetingsNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>OpenAI ha anunciado el 22 de diciembre que sus asistentes personales, los Dots, empiezan a poder seguir reuniones de trabajo. Según las <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">notas de la actualización</a>, pueden transcribir una conversación, responder a preguntas mientras se celebra y empezar a preparar algunas de las tareas que se acuerden en ella.</p>
+    <p>La compañía ya había adelantado esta posibilidad el <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">2 de diciembre</a>, cuando amplió el acceso a los Dots. A diferencia de una conversación normal con ChatGPT, estos asistentes pueden seguir trabajando en un encargo después de cerrar el chat. La novedad consiste en trasladar esa forma de trabajar a una reunión sin tener que esperar a que termine.</p>
+  </section>
+  <section>
+    <h2>Una ayuda que empieza antes de colgar</h2>
+    <p>Pensemos en una reunión para organizar el lanzamiento de una web. Alguien propone retrasar la publicación, otra persona plantea cambiar el diseño y al final se acuerda enviar una lista de cambios. El asistente podría ir preparando un borrador de esa lista mientras continúa el debate. Si surgen dudas sobre qué fecha se decidió, se le puede preguntar por escrito sin interrumpir a los demás.</p>
+    <p>Al detener la grabación, las notas y las tareas pendientes quedan guardadas en ChatGPT Space. El asistente no sustituye al responsable del proyecto: antes de dar por válida una fecha o enviar el documento a un cliente, conviene comprobar que no haya confundido una propuesta con una decisión definitiva.</p>
+    <p>ChatGPT ya contaba con un <a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt">complemento para tomar notas en reuniones</a>. La nueva función no necesita que se instale ese complemento. Los resúmenes guardados anteriormente siguen estando en el apartado My Meetings de Space, aunque la persona no tenga acceso a las reuniones con Dots.</p>
+  </section>
+  <section>
+    <h2>El asistente no aparece en la lista de participantes</h2>
+    <p>El sistema utiliza el micrófono y el sonido del Mac, de modo que también puede seguir una conversación presencial. La <a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot">guía oficial de OpenAI</a> advierte de que no avisa automáticamente a los demás asistentes: hay que informarles de la grabación y obtener el permiso de todos antes de iniciarla. Las notas son privadas inicialmente y el usuario decide si las comparte.</p>
+    <p>Según esa documentación, el audio se elimina tras procesarlo salvo que un administrador cambie esa configuración. La transcripción completa, en cambio, se conserva indefinidamente por defecto; no debe confundirse con las notas, que se rigen por la política de conservación de Space. OpenAI afirma que no utiliza el audio ni las transcripciones literales para entrenar sus modelos.</p>
+    <p>El despliegue es gradual y de alcance mundial para usuarios de Business y Enterprise que cumplan los requisitos, en la aplicación de ChatGPT para macOS. En Enterprise debe activarlo un administrador. Aunque Plus y Pro ya incluyen Dots en España, la actualización de reuniones no se anuncia para esas cuentas personales. Tampoco se ha dado una fecha para su llegada a Windows.</p>
+  </section>
+</ArticleLayout>

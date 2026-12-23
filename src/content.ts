@@ -160,7 +160,17 @@ export const claude56News = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const dotsMeetingsNews = {
+  section: 'noticias',
+  title: "ChatGPT incorpora sus asistentes Dots a las reuniones de trabajo",
+  url: `${base}noticias/chatgpt-dots-reuniones-trabajo/`,
+  summary: "Los asistentes pueden tomar notas, responder en privado y adelantar tareas durante una reunión con permiso de todos.",
+  cover: 'images/chatgpt-dots-reuniones-trabajo.jpg',
+  date: '2026-12-23',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
