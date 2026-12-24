@@ -170,7 +170,17 @@ export const dotsMeetingsNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const adaAnimationNews = {
+  section: 'noticias',
+  title: "OpenAI muestra cómo GPT-Ada crea animaciones 3D que se pueden editar",
+  url: `${base}noticias/gpt-ada-animaciones-3d-editables/`,
+  summary: "La demostración permite cambiar personajes, luces y cámaras por separado. El acceso sigue limitado a socios.",
+  cover: 'images/gpt-ada-animaciones-3d-editables.jpg',
+  date: '2026-12-24',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { adaAnimationNews } from '../../content';
+---
+
+<ArticleLayout entry={adaAnimationNews} description={adaAnimationNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>OpenAI ha publicado el 23 de diciembre <a href="https://openai.com/index/animating-worlds/">una demostración de animación</a> en la que GPT-Ada ayuda a construir escenas tridimensionales. A diferencia de un vídeo terminado, los elementos de cada plano se pueden modificar por separado mediante instrucciones a la IA o editarlos a mano.</p>
+    <p>La presentación llega dos días después del anuncio de Voyager, un programa de acceso anticipado a algunos de los modelos más avanzados de la compañía. Las secuencias se han creado en colaboración con personas, utilizando código y herramientas profesionales de animación 3D.</p>
+  </section>
+  <section>
+    <h2>Cambiar una escena sin empezar de cero</h2>
+    <p>Un vídeo es una sucesión de imágenes. Si queremos cambiar la iluminación de una habitación que aparece en él, el archivo no contiene las lámparas ni las paredes como objetos editables. En un proyecto 3D podemos conservar los elementos por separado y volver a generar las imágenes tras modificar solo lo necesario.</p>
+    <p>Imaginemos un cortometraje sobre un barco. Si el director quiere que la acción ocurra al atardecer, puede cambiar la luz y comprobar el efecto sobre el agua sin rediseñar el barco. GPT-Ada pretende facilitar ese trabajo con instrucciones escritas, dejando abierta la posibilidad de ajustar los detalles a mano.</p>
+    <p>En un ejemplo, recogido también por <a href="https://www.invenglobal.com/articles/30422/make-the-dinosaur-mechanical-openai-shows-how-gpt-ada-animates-editable-worlds">Inven Global</a>, el equipo experimentó con las condiciones atmosféricas y la perspectiva de una escena de dinosaurios, y llegó a convertir al animal en una criatura mecánica. No se superpone un filtro sobre el vídeo: se modifica la escena que servirá para producirlo.</p>
+  </section>
+  <section>
+    <h2>De la animación al videojuego</h2>
+    <p>El uso de código permite además calcular efectos físicos, como las fuerzas que afectan a una tela cuando se mueve. OpenAI muestra una bufanda que se engancha en los cuernos de una cabra y otra secuencia en la que se simula el movimiento del agua. Un artista puede revisar los resultados y decidir si esa simulación refleja lo que quiere contar.</p>
+    <p>La compañía ha experimentado también con la reutilización de escenarios de películas de animación para desarrollar videojuegos. Así, quienes construyen un mundo digital podrían aprovechar parte del trabajo en otro formato. Que un escenario funcione en una película no garantiza que funcione bien como juego interactivo.</p>
+  </section>
+  <section>
+    <h2>Por ahora, solo para socios seleccionados</h2>
+    <p>El <a href="https://openai.com/index/voyager/">programa Voyager</a> contempla el acceso de socios a GPT-Ada mediante Codex, la API y otras plataformas. No equivale al lanzamiento de un generador de animaciones para todos los usuarios de ChatGPT. Tampoco se ha anunciado un precio público por producir una escena de este tipo.</p>
+    <p>El objetivo declarado es estudiar cómo ayudar a artistas independientes y equipos pequeños. Las demostraciones muestran lo que ha logrado la colaboración entre personas y el modelo, pero aún no sabemos cuánto costará mantener esa calidad en una producción completa ni cuántas horas de supervisión humana requerirá.</p>
+  </section>
+</ArticleLayout>
