@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { metaGlassesPrivacyNews } from '../../content';
+---
+
+<ArticleLayout entry={metaGlassesPrivacyNews} description={metaGlassesPrivacyNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Un tribunal de Ámsterdam ha ordenado el 24 de diciembre que Meta deje de ofrecer sus gafas inteligentes en los Países Bajos. En dos procedimientos civiles urgentes, el juez considera que su diseño y el tratamiento de los datos de las personas que aparecen en las grabaciones vulneran su privacidad.</p>
+    <p>Las gafas incorporan cámaras y micrófonos que permiten hacer fotos, grabar vídeos y consultar a Meta AI sobre lo que hay delante del usuario. A diferencia de un teléfono, no hace falta sacar un dispositivo del bolsillo para captar imágenes. Esa comodidad es precisamente uno de los motivos de preocupación del tribunal.</p>
+  </section>
+  <section>
+    <h2>La privacidad de quien no lleva las gafas</h2>
+    <p>Según el <a href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden">comunicado judicial</a>, el aviso luminoso de las grabaciones no protege de forma suficientemente eficaz a los demás. El juez considera que el problema no se resuelve únicamente responsabilizando a quien graba de manera indebida: Meta también debe responder por el diseño del producto que comercializa.</p>
+    <p>Pensemos en alguien que pide al asistente información sobre un monumento mientras pasea por la ciudad. En el encuadre pueden aparecer personas que no utilizan ninguna aplicación de Meta ni han comprado sus gafas. La cuestión es qué ocurre con sus imágenes cuando la consulta llega a los sistemas de la empresa.</p>
+    <p>El tribunal ha examinado tanto el uso del asistente como las subidas de imágenes a Facebook o Instagram. Concluye que Meta no ha acreditado una base legal válida para tratar determinados datos personales de terceros conforme al Reglamento General de Protección de Datos (RGPD). El problema abarca también su utilización para entrenar modelos de inteligencia artificial.</p>
+  </section>
+  <section>
+    <h2>Qué cambia a partir de ahora</h2>
+    <p>La prohibición de que Meta comercialice las gafas en el país es inmediata. Las <a href="https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBAMS:2026:12601">resoluciones</a> ordenan detener el tratamiento de imágenes y sonidos identificables de residentes en el país mientras Meta no disponga de una base legal válida. No se trata de una retirada general de todas las gafas que ya están en manos de sus propietarios.</p>
+    <p>Meta debe acreditar las medidas adoptadas antes del 18 de enero de 2027. Si incumple las órdenes, desde esa fecha se prevén penalizaciones de 100.000 euros diarios, con los límites de 10 millones fijados por el juez.</p>
+    <p>Meta ha indicado a <a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">Reuters</a> que discrepa de la valoración judicial de sus medidas de protección y que recurrirá la decisión. Las reclamaciones contra el fabricante de monturas Luxottica han sido desestimadas por falta de fundamentación suficiente.</p>
+  </section>
+  <section>
+    <h2>¿Qué significa para España?</h2>
+    <p>Es una decisión provisional circunscrita a los Países Bajos, no una prohibición europea ni española. Sin embargo, las empresas que venden productos conectados con cámaras en la Unión Europea tendrán que prestar atención a cómo se protege a las personas que aparecen en ellos, incluso si nunca han aceptado sus condiciones de uso.</p>
+  </section>
+</ArticleLayout>

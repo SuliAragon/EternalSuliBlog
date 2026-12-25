@@ -180,7 +180,17 @@ export const adaAnimationNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const metaGlassesPrivacyNews = {
+  section: 'noticias',
+  title: "Un tribunal neerlandés prohíbe a Meta vender sus gafas con IA",
+  url: `${base}noticias/meta-gafas-ia-privacidad-paises-bajos/`,
+  summary: "La justicia exige proteger los datos de las personas grabadas. Meta anuncia que recurrirá.",
+  cover: 'images/meta-gafas-ia-privacidad-paises-bajos.jpg',
+  date: '2026-12-25',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
