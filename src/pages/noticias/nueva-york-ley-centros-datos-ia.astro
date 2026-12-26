@@ -1,0 +1,26 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { nyDataCentersNews } from '../../content';
+---
+
+<ArticleLayout entry={nyDataCentersNews} description={nyDataCentersNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>El estado de Nueva York ha decidido poner nuevas condiciones al crecimiento de los centros de datos, las instalaciones donde se alojan los servidores que hacen funcionar buena parte de la inteligencia artificial. La gobernadora Kathy Hochul firmó el 23 de diciembre la ley de desarrollo responsable de centros de datos y el día 24 anunció un acuerdo con los legisladores para modificarla.</p>
+    <p>La medida llega en un momento en que las empresas necesitan cada vez más capacidad de cálculo para entrenar modelos y atender las consultas de sus usuarios. El debate se ha trasladado de las pantallas a las redes eléctricas, los recursos de agua y las localidades que reciben estas instalaciones.</p>
+  </section>
+  <section>
+    <h2>Qué se ha aprobado y qué falta por aprobar</h2>
+    <p>El <a href="https://www.nysenate.gov/legislation/bills/2025/A11560">texto firmado</a> establece una pausa de un año para conceder nuevos permisos ambientales a centros con una demanda máxima de 20 megavatios o más. Hay excepciones, entre ellas las renovaciones de autorizaciones ya concedidas y los proyectos cuya construcción hubiera comenzado antes de la entrada en vigor.</p>
+    <p>El pacto anunciado por la <a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law">gobernadora</a> plantea un umbral diferente, de 36 megavatios, y prolongar la moratoria hasta finales de 2027. Su calendario prevé seis meses adicionales tras concluir el estudio ambiental en curso y establecer las nuevas políticas. Como explica <a href="https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill">la radio pública WRVO</a>, los cambios aún necesitan una votación legislativa en enero.</p>
+  </section>
+  <section>
+    <h2>Quién pagará la energía</h2>
+    <p>La propuesta busca que el coste de ampliar las redes para alimentar estos grandes edificios no recaiga en los hogares. El acuerdo contempla una categoría específica de tarifas para centros de datos y la eliminación de determinados incentivos fiscales estatales para instalaciones de 20 megavatios o más. También fija para ellas un objetivo de al menos un 70 % de energía renovable en 2040. La tarifa concreta todavía tendrá que establecerla el regulador.</p>
+    <p>Un centro de 36 megavatios funcionando a plena potencia durante una hora consumiría 36.000 kilovatios hora. No es una estimación del gasto de todos los centros: sirve para entender por qué una instalación de estas dimensiones puede requerir refuerzos importantes de la red.</p>
+    <p>Las empresas que desarrollen proyectos de ese tamaño deberán, según el acuerdo, celebrar al menos dos audiencias en cada comunidad afectada y negociar compromisos vinculantes de inversión local antes de obtener los permisos ambientales.</p>
+  </section>
+  <section>
+    <h2>Un límite a la infraestructura, no a las aplicaciones</h2>
+    <p>La medida no impide usar ChatGPT u otros asistentes en Nueva York, ni obliga a cerrar los centros que ya funcionan. El reto pendiente es convertir el acuerdo en una modificación legal y completar el estudio de los efectos sobre la energía, el agua y el aire. Para los operadores, el emplazamiento y la conexión eléctrica de un futuro centro pueden ser tan decisivos como los chips que quieran instalar.</p>
+  </section>
+</ArticleLayout>

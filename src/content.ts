@@ -190,7 +190,17 @@ export const metaGlassesPrivacyNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const nyDataCentersNews = {
+  section: 'noticias',
+  title: "Nueva York aprueba una ley para frenar los grandes centros de datos de IA",
+  url: `${base}noticias/nueva-york-ley-centros-datos-ia/`,
+  summary: "La regulación de permisos y consumo energético busca proteger a los vecinos. El acuerdo prevé cambios en 2027.",
+  cover: 'images/nueva-york-ley-centros-datos-ia.jpg',
+  date: '2026-12-26',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',
