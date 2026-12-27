@@ -200,7 +200,17 @@ export const nyDataCentersNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const ling33News = {
+  section: 'noticias',
+  title: "Ant Group libera una IA que analiza documentos extensos y usa solo parte de sus parámetros",
+  url: `${base}noticias/ling-3-3-flash-pesos-abiertos/`,
+  summary: "Ling-3.3-flash mejora la ejecución de tareas complejas sin aumentar el tamaño del modelo anterior.",
+  cover: 'images/ling-3-3-flash-pesos-abiertos.jpg',
+  date: '2026-12-27',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

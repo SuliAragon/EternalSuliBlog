@@ -1,0 +1,26 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { ling33News } from '../../content';
+---
+
+<ArticleLayout entry={ling33News} description={ling33News.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Ant Group, el grupo tecnológico chino vinculado a Alipay, presentó el 26 de diciembre Ling-3.3-flash. Su equipo inclusionAI ha publicado en <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">Hugging Face</a> los pesos del modelo con licencia MIT, que permite utilizarlos y modificarlos, también para proyectos comerciales, respetando las condiciones de la licencia. La novedad llega con mejoras en programación, documentos y tareas que requieren varios pasos.</p>
+    <p>El modelo está diseñado para trabajar con texto, imágenes y vídeo, y admite hasta un millón de tokens de contexto, las unidades en las que convierte la información que recibe. Eso permite introducir materiales extensos en una misma consulta, aunque no garantiza que recuerde cada detalle o lo interprete correctamente.</p>
+  </section>
+  <section>
+    <h2>Una IA grande que reparte el trabajo</h2>
+    <p>La compañía mantiene aproximadamente 560.000 millones de parámetros, los valores numéricos que determinan el funcionamiento del modelo. Sin embargo, para procesar cada token utiliza unos 25.000 millones. La arquitectura, conocida como mezcla de expertos, reparte los cálculos entre distintos grupos de parámetros y selecciona los necesarios en cada momento.</p>
+    <p>Es una manera de aprovechar una gran capacidad sin ejecutar todas las partes de la red para cada fragmento de texto. No significa que baste con disponer de memoria para 25.000 millones de parámetros: los demás siguen formando parte del modelo.</p>
+  </section>
+  <section>
+    <h2>Qué cambia en una tarea real</h2>
+    <p>Imaginemos que un pequeño negocio quiere comparar varios catálogos de proveedores con sus facturas. Un asistente basado en Ling podría combinar el contenido de los documentos con las tablas e imágenes y preparar una lista de diferencias. Sería necesario comprobar las cifras y los documentos originales antes de utilizar el resultado.</p>
+    <p>En las pruebas publicadas por el equipo, la proporción de tareas documentales de GDP.pdf en las que se cumplen todos los requisitos pasa del 24,8 % al 38 %. En otra prueba, AA-Omniscience, la tasa de respuestas inventadas baja del 34,7 % al 20,8 %. Son avances medidos en ejercicios concretos: no equivalen a esos porcentajes de acierto para cualquier consulta. Como recoge <a href="https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source">Pandaily</a>, el equipo también ajustó algunas otras evaluaciones.</p>
+  </section>
+  <section>
+    <h2>Abierto, pero no para cualquier ordenador</h2>
+    <p>La configuración de referencia para trabajar con todo ese contexto emplea ocho tarjetas gráficas de clase 141 GB. Descargar los archivos no convierte el modelo en una alternativa gratuita para cualquier portátil, porque ejecutarlo exige infraestructura y recursos.</p>
+    <p>El <a href="https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/">registro de novedades de Ant</a> confirma que el servicio de API ya está disponible para texto e imágenes. Su <a href="https://developer.ant-ling.com/zh-CN/docs/models/ling/">documentación</a> distingue esta oferta del modelo descargable, que sí contempla vídeo. Para desarrolladores y empresas, la licencia abre la opción de alojarlo en sus propios servidores y probarlo con sus herramientas, sin depender exclusivamente del servicio de Ant.</p>
+  </section>
+</ArticleLayout>
