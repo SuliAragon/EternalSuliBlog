@@ -210,7 +210,17 @@ export const ling33News = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const geminiCryptoNews = {
+  section: 'noticias',
+  title: "Google introduce límites en Gemini para proteger el cifrado de internet",
+  url: `${base}noticias/gemini-limites-criptografia/`,
+  summary: "Carbon y Neon reciben nuevas barreras de seguridad. Google mantiene el apoyo al aprendizaje y a la defensa informática.",
+  cover: 'images/gemini-limites-criptografia.jpg',
+  date: '2026-12-28',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

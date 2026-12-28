@@ -1,0 +1,26 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { geminiCryptoNews } from '../../content';
+---
+
+<ArticleLayout entry={geminiCryptoNews} description={geminiCryptoNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Google DeepMind anunció el 27 de diciembre que ha empezado a incorporar nuevas protecciones en Gemini Carbon y Neon. El objetivo es impedir que estos modelos de inteligencia artificial se utilicen para debilitar los sistemas criptográficos más extendidos. Según su <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">anuncio</a>, Google también aclarará esa prohibición en sus normas de uso.</p>
+    <p>La criptografía no es algo que solo interese a los especialistas en seguridad. Cuando enviamos un mensaje privado, entramos en nuestra banca por internet o instalamos una actualización, intervienen mecanismos matemáticos que ayudan a proteger los datos y verificar su autenticidad. La IA también puede acelerar la investigación de esos mecanismos, tanto para reforzarlos como para descubrir sus debilidades.</p>
+  </section>
+  <section>
+    <h2>Qué está cambiando y qué no</h2>
+    <p>El despliegue anunciado afecta a Carbon y Neon. Google quiere limitar las peticiones encaminadas a romper protecciones de uso generalizado y ciertas investigaciones que podrían cuestionar las bases matemáticas de esas protecciones. Google mantiene las consultas educativas, como estudiar cómo funcionan las firmas digitales.</p>
+    <p>Un desarrollador podrá seguir pidiendo ayuda para reforzar su aplicación con bibliotecas criptográficas, según recoge <a href="https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/">Reuters</a>. Google reconoce, sin embargo, que los filtros pueden rechazar por error algunas consultas legítimas. Su efecto real sobre el trabajo de los investigadores queda por comprobar.</p>
+  </section>
+  <section>
+    <h2>Por qué preocupa ahora</h2>
+    <p>El 2 de diciembre, tres organismos estadounidenses, entre ellos la NSA y la CISA, publicaron un <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">comunicado conjunto</a> tras recibir información de empresas de IA sobre descubrimientos que afectan a la seguridad de algunos sistemas criptográficos. Su evaluación descartaba por entonces una amenaza inmediata y generalizada, aunque pedía acelerar la modernización de la infraestructura digital.</p>
+    <p>Al día siguiente, <a href="https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/">ocho empresas tecnológicas</a>, incluidas Google, OpenAI y Anthropic, apoyaron esa llamada a avanzar hacia la criptografía poscuántica.</p>
+    <p>Se trata de técnicas que están diseñadas para resistir los ataques de futuros ordenadores cuánticos. En 2024, el organismo estadounidense de estándares <a href="https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved">NIST aprobó tres normas</a> para proteger el establecimiento de claves y las firmas digitales. No hace falta un ordenador cuántico para utilizar estas técnicas. Adoptarlas exige cambios en los programas y sistemas que las utilizan, no solo instalar un nuevo asistente de IA.</p>
+  </section>
+  <section>
+    <h2>Qué significa para el usuario</h2>
+    <p>Las nuevas limitaciones de Gemini no sustituyen el mantenimiento de los servicios digitales. El anuncio no establece una fecha para completar el despliegue ni aporta resultados independientes que permitan medir su eficacia. Mientras se incorporan estas barreras, la actualización de las tecnologías que protegen nuestras comunicaciones sigue siendo responsabilidad de quienes desarrollan y mantienen esos servicios.</p>
+  </section>
+</ArticleLayout>
