@@ -220,7 +220,17 @@ export const geminiCryptoNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const claudeFraudPrivacyNews = {
+  section: 'noticias',
+  title: "Anthropic retira una prueba de Claude que recopilaba datos del ordenador",
+  url: `${base}noticias/claude-retira-prueba-antifraude-privacidad/`,
+  summary: "La empresa desactiva el ensayo antifraude y anuncia que eliminará los datos recogidos.",
+  cover: 'images/claude-retira-prueba-antifraude-privacidad.jpg',
+  date: '2026-12-29',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

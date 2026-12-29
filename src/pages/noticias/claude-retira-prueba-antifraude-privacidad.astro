@@ -1,0 +1,23 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { claudeFraudPrivacyNews } from '../../content';
+---
+
+<ArticleLayout entry={claudeFraudPrivacyNews} description={claudeFraudPrivacyNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Anthropic ha retirado una prueba antifraude de las aplicaciones de Claude tras las críticas por la información que podía obtener de los dispositivos. La empresa explicó el 28 de diciembre en su <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">centro de ayuda</a> que el ensayo ya está desactivado y que su código era más amplio de lo necesario para el objetivo que perseguía.</p>
+    <p>La intención era detectar la creación masiva de cuentas falsas y la reventa de acceso a Claude a personas que habían sido expulsadas del servicio o que se encontraban en regiones donde no está disponible. Estas prácticas pueden perjudicar a los usuarios legítimos. Sin embargo, la forma de comprobarlas ha abierto un debate sobre la privacidad de quienes instalan asistentes de inteligencia artificial en sus equipos.</p>
+  </section>
+  <section>
+    <h2>Qué información recopilaba</h2>
+    <p>La prueba de escritorio estuvo activa entre el 15 y el 27 de diciembre. Anthropic cifra su alcance en menos del 10 % de las cuentas de los planes Free, Pro, Max y Ultra que utilizaban Claude Desktop. Según la compañía, ni los planes Team y Enterprise, ni la API ni Claude Code en la terminal participaron en este ensayo.</p>
+    <p>Entre los datos recogidos había características del hardware, información sobre las protecciones del sistema y ciertos identificadores del dispositivo transformados mediante técnicas criptográficas. La compañía sostiene que no accedió a las conversaciones, a los documentos ni al contenido escrito con el teclado.</p>
+    <p>Una <a href="https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool">investigación de Axios</a> publicada este martes describe funciones adicionales presentes en el código, como contar interacciones de teclado y ratón dentro de la aplicación. La capacidad de consultar una información no demuestra por sí sola que esta se enviara a los servidores. El medio tampoco pudo determinar qué datos recibió Anthropic de cada equipo.</p>
+  </section>
+  <section>
+    <h2>Qué debe hacer el usuario</h2>
+    <p>La actualización estable 20.3155.2 de Claude Desktop elimina el código inactivo, según Anthropic. Normalmente se instala de forma automática, aunque los equipos con actualizaciones administradas por una organización pueden necesitar que su departamento informático intervenga. La empresa ha desactivado también una prueba similar en iOS y Android; las próximas versiones móviles retirarán el código correspondiente.</p>
+    <p>La distinción entre una cuenta personal y una empresarial importa. Por ejemplo, utilizar Claude con una suscripción Pro en el portátil del trabajo no equivale a usar una cuenta Enterprise: el primero de esos casos sí podía entrar en el ensayo.</p>
+    <p>Anthropic indica que está borrando los datos recogidos, salvo cuando deba conservarlos por obligación legal. Encontrar el archivo llamado Umber Finch tampoco demuestra que la comprobación llegara a ejecutarse. No se ha publicado un listado de las cuentas afectadas. Queda por ver cómo informará a los usuarios antes de futuras pruebas de este tipo, especialmente cuando un asistente tiene acceso a un entorno de trabajo.</p>
+  </section>
+</ArticleLayout>
