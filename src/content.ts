@@ -230,7 +230,17 @@ export const claudeFraudPrivacyNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const geminiCodeTheftNews = {
+  section: 'noticias',
+  title: "Google confirma el robo de código de dos modelos de Gemini 4",
+  url: `${base}noticias/robo-codigo-gemini-4/`,
+  summary: "La intrusión afectó a un entorno de pruebas. Google no ha detectado acceso a datos de usuarios.",
+  cover: 'images/robo-codigo-gemini-4.jpg',
+  date: '2026-12-30',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [geminiCodeTheftNews, claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

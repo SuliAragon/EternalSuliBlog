@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { geminiCodeTheftNews } from '../../content';
+---
+
+<ArticleLayout entry={geminiCodeTheftNews} description={geminiCodeTheftNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Google confirmó el 29 de diciembre que alguien accedió sin autorización a un entorno donde la compañía realizaba pruebas con Gemini. El incidente ocurrió durante los días 24 y 25 y permitió obtener copias de código asociado a dos de sus modelos: Gemini 4 Hydrogen y Gemini 4 Carbon.</p>
+    <p>La empresa informó de lo sucedido en su <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">blog oficial</a> y Alphabet, su matriz, presentó un <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm">documento ante la SEC</a>, el regulador bursátil estadounidense. Los responsables de seguridad de Google bloquearon el acceso al entorno afectado y colaboran con las autoridades para esclarecer el incidente. La identidad del atacante no se ha hecho pública.</p>
+  </section>
+  <section>
+    <h2>¿Han robado las conversaciones de Gemini?</h2>
+    <p>Hasta ahora, Google asegura que no ha encontrado indicios de que se haya accedido a información de clientes, usuarios o datos de entrenamiento. Tampoco ha detectado modificaciones en los modelos ni señales de que otros sistemas de IA, incluidos los que todavía no ha presentado, hayan sido alcanzados por esta intrusión.</p>
+    <p>La compañía afirma que sus productos siguen funcionando con normalidad. El lugar afectado era un entorno independiente de pruebas en la nube, no necesariamente el sistema que atiende las consultas de los usuarios. Es una distinción importante: un robo de tecnología no equivale automáticamente a una filtración de conversaciones privadas.</p>
+    <p>Por ejemplo, si alguien consulta Gemini para preparar un viaje o resumir un documento, lo anunciado no significa que ese texto haya acabado en manos del atacante. La información disponible tampoco permite descartar de manera definitiva otros efectos: la investigación sigue abierta.</p>
+  </section>
+  <section>
+    <h2>Lo que todavía no sabemos del código robado</h2>
+    <p>Google no ha precisado qué archivos se copiaron ni si entre ellos se encontraban los pesos de los modelos. Estos son los valores numéricos que la IA ajusta durante su entrenamiento y que condensan buena parte de lo aprendido. Son distintos del software que permite poner el modelo en funcionamiento y ofrecer sus respuestas.</p>
+    <p>Como explica <a href="https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/">Reuters</a>, el alcance de la pérdida depende de esa diferencia. El entrenamiento de un modelo avanzado requiere recursos computacionales, tiempo y trabajo especializado. Obtener una parte del software asociado no implica disponer de todo lo necesario para reproducir una IA con las mismas capacidades.</p>
+  </section>
+  <section>
+    <h2>Una industria que también debe proteger sus modelos</h2>
+    <p>El comunicado reconoce que Google y otras compañías afrontan intentos de apropiación de tecnología de IA. La empresa señala que seguirá mejorando sus defensas y compartiendo información sobre amenazas con otros actores del sector.</p>
+    <p>La seguridad de los asistentes no termina en evitar respuestas perjudiciales o proteger los datos que les entregamos. También incluye los entornos donde se desarrollan y evalúan antes de llegar al público. Queda por saber exactamente qué material se ha sustraído y cómo afecta a la protección de los sistemas de Google.</p>
+  </section>
+</ArticleLayout>
