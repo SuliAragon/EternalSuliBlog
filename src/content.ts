@@ -240,7 +240,17 @@ export const geminiCodeTheftNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [geminiCodeTheftNews, claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const qwenAudioNews = {
+  section: 'noticias',
+  title: "Alibaba lanza Qwen-Audio-4 para conversar, transcribir y generar voz",
+  url: `${base}noticias/qwen-audio-4-voz/`,
+  summary: "Qwen-Audio-4 reúne conversación en directo, transcripción con separación de hablantes y síntesis de voz.",
+  cover: 'images/qwen-audio-4-voz.jpg',
+  date: '2026-12-31',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [qwenAudioNews, geminiCodeTheftNews, claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

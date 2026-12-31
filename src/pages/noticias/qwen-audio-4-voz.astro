@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { qwenAudioNews } from '../../content';
+---
+
+<ArticleLayout entry={qwenAudioNews} description={qwenAudioNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Alibaba presentó el 30 de diciembre Qwen-Audio-4, una familia de modelos de IA especializados en la voz. La compañía incorpora tres herramientas para mantener conversaciones, transcribir grabaciones y generar voz a partir de texto. También ofrece una variante de reconocimiento de voz en directo.</p>
+    <p>El objetivo es que hablar con un programa se parezca menos a enviar mensajes de audio y más a una conversación en la que podemos matizar lo que decimos sin esperar al final de cada respuesta. El <a href="https://www.alibabacloud.com/help/en/model-studio/newly-released-models">anuncio técnico de Alibaba Cloud</a> detalla las novedades de cada modelo.</p>
+  </section>
+  <section>
+    <h2>Hablar mientras la IA trabaja</h2>
+    <p>Qwen-Audio-4-Live puede escuchar y hablar de forma simultánea. Según la empresa, interpreta las pausas, la entonación y el contexto para distinguir si la persona está pensando, quiere aportar otro dato o pretende interrumpir la respuesta.</p>
+    <p>El servicio combina un modelo que mantiene el diálogo con otro que puede encargarse de razonamientos más laboriosos. La <a href="https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-live">documentación para desarrolladores</a> contempla la posibilidad de delegar trabajos en segundo plano y modificarlos durante la conversación.</p>
+    <p>Imaginemos un asistente de una tienda al que pedimos buscar un artículo y, mientras lo hace, añadimos que lo necesitamos para un regalo y tenemos un presupuesto máximo. La conversación podría continuar sin repetir toda la petición. Para consultar el inventario real, el negocio tendría que conectar el asistente con sus propios sistemas.</p>
+  </section>
+  <section>
+    <h2>De la reunión al texto, y del texto a la voz</h2>
+    <p>Qwen-Audio-4-ASR convierte grabaciones en texto e identifica las intervenciones de los hablantes mediante etiquetas y marcas temporales. No significa que conozca su identidad: permite distinguir quién interviene en cada tramo. También admite vocabulario especializado para ayudar a reconocer nombres y términos técnicos.</p>
+    <p>Su variante en directo entrega fragmentos de texto conforme recibe el sonido y puede activar esa separación de hablantes. Por su parte, Qwen-Audio-4-TTS sintetiza voz con control del timbre y del estilo de lectura. Esto abre posibilidades para subtítulos, audiolibros y doblaje. La clonación de voz también está contemplada, por lo que su uso debe respetar el consentimiento de la persona cuya voz se utiliza.</p>
+  </section>
+  <section>
+    <h2>¿Podemos utilizarlo ya?</h2>
+    <p>Los nuevos modelos se ofrecen mediante una API, tal como recoge <a href="https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/">MarkTechPost</a>. Una aplicación debe integrarlos y asumir los costes correspondientes; el lanzamiento no supone que las funciones estén disponibles gratuitamente para todos los usuarios de Qwen.</p>
+    <p>Alibaba ofrece Live en su servicio internacional. Queda por comprobar cómo funcionan los sistemas con conversaciones reales en español, ruido de fondo y distintos acentos. Los resultados de la transcripción y las acciones del asistente seguirán necesitando revisión, especialmente cuando una confusión pueda provocar una decisión importante.</p>
+  </section>
+</ArticleLayout>
