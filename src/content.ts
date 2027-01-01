@@ -250,7 +250,17 @@ export const qwenAudioNews = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [qwenAudioNews, geminiCodeTheftNews, claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const grok5News = {
+  section: 'noticias',
+  title: "Grok 5 llega en fase beta y recorta distancias en programación",
+  url: `${base}noticias/grok-5-beta/`,
+  summary: "El nuevo modelo mejora en programación y ofrece una rebaja temporal del 50 % en la API.",
+  cover: 'images/grok-5-beta.jpg',
+  date: '2027-01-01',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [grok5News, qwenAudioNews, geminiCodeTheftNews, claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

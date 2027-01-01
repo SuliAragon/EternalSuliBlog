@@ -1,0 +1,26 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { grok5News } from '../../content';
+---
+
+<ArticleLayout entry={grok5News} description={grok5News.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>SpaceX Super Intelligence, la compañía que desarrolla Grok, cerró 2026 con la presentación de Grok 5. El nuevo modelo de inteligencia artificial está diseñado para resolver problemas complejos de programación, ingeniería y trabajo profesional. Su <a href="https://spacexsi.com/news/grok-5">anuncio oficial del 31 de diciembre</a> confirma que empieza a distribuirse en fase beta, todavía sin un lanzamiento general.</p>
+    <p>El objetivo es que la IA no se limite a responder preguntas, sino que pueda abordar encargos de mayor envergadura: interpretar requisitos, escribir código, utilizar herramientas y elaborar resultados que puedan revisarse. Para demostrarlo, la compañía ha publicado varios proyectos interactivos generados con el nuevo modelo.</p>
+  </section>
+  <section>
+    <h2>De crear un videojuego a resolver problemas de trabajo</h2>
+    <p>Entre las demostraciones hay una reconstrucción tridimensional de calles de San Francisco para un juego de carreras y un escenario de Manhattan con edificios, tráfico y metro. La compañía explica que empleó múltiples agentes de IA para dividir el trabajo. Son ejemplos seleccionados por la empresa, no una garantía de que cualquier usuario consiga el mismo resultado con una sola instrucción.</p>
+    <p>La mejora también tiene respaldo externo. En sus <a href="https://artificialanalysis.ai/articles/grok-5">evaluaciones publicadas el 31 de diciembre</a>, Artificial Analysis sitúa a Grok 5 en 60 puntos de su índice de inteligencia, cerca de Gemini 4 Neon. Claude Opus 5.6 y GPT-6.3 Astra conservan una puntuación superior según la comparación publicada en el lanzamiento.</p>
+    <p>En la prueba Terminal-Bench 4.1, que plantea tareas para resolver con herramientas informáticas, la puntuación del nuevo Grok ronda el 68 %, frente al 25 % de Grok 4.7. Es un avance notable en ese examen concreto, aunque no significa que el modelo acierte siempre ni que sea el mejor para todas las tareas.</p>
+  </section>
+  <section>
+    <h2>La potencia no tiene por qué exigir el máximo esfuerzo</h2>
+    <p>Grok 5 admite cuatro niveles de razonamiento. Artificial Analysis obtuvo 60 puntos tanto con el nivel alto como con el máximo, pero el primero costó un 57 % menos por tarea en su evaluación. Para quien utiliza estos modelos a diario, la diferencia importa: emplear más recursos no siempre mejora el resultado en la misma proporción. Por ejemplo, podemos reservar el nivel máximo para un fallo complejo y utilizar uno inferior para cambios pequeños.</p>
+    <p>La <a href="https://docs.grok.com/developers/models/grok-5-beta">documentación de la API</a> anuncia una rebaja del 50 % durante las pruebas. En solicitudes de menos de 256.000 tokens de entrada, las tarifas promocionales son de 1 dólar por millón de tokens de entrada y 3 por millón de salida. Las peticiones más largas tienen tarifas superiores.</p>
+  </section>
+  <section>
+    <h2>¿Quién puede probar Grok 5?</h2>
+    <p>La compañía invita a solicitar acceso a la beta y limita la API a equipos empresariales seleccionados. No ha dado una fecha para el lanzamiento general. Queda por ver cómo se comporta con proyectos reales, qué límites tendrán los distintos planes y cuánto costará utilizarlo cuando termine la promoción.</p>
+  </section>
+</ArticleLayout>
