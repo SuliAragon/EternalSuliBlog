@@ -260,7 +260,17 @@ export const grok5News = {
   credit: 'EternalSuli',
 } satisfies Entry;
 
-export const news: Entry[] = [grok5News, qwenAudioNews, geminiCodeTheftNews, claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
+export const nyRaiseNews = {
+  section: 'noticias',
+  title: "Nueva York exige notificar incidentes críticos de IA en 72 horas",
+  url: `${base}noticias/nueva-york-raise-ia/`,
+  summary: "La ley RAISE ya está en vigor y obliga a publicar informes de seguridad y transparencia.",
+  cover: 'images/nueva-york-raise-ia.jpg',
+  date: '2027-01-02',
+  credit: 'EternalSuli',
+} satisfies Entry;
+
+export const news: Entry[] = [nyRaiseNews, grok5News, qwenAudioNews, geminiCodeTheftNews, claudeFraudPrivacyNews, geminiCryptoNews, ling33News, nyDataCentersNews, metaGlassesPrivacyNews, adaAnimationNews, dotsMeetingsNews, claude56News, eim1News, museLocalNews, heliumNews, lovableMobileNews, duplexNews, lyriaNews, skydiveNews, koreaAIForAllNews, openaiMathNews, gptAstraNews, claudeDuetNews, geminiWorkspaceNews, whatsappNews];
 
 export const editorial = {
   section: 'articulos',

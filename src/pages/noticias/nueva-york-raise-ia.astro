@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { nyRaiseNews } from '../../content';
+---
+
+<ArticleLayout entry={nyRaiseNews} description={nyRaiseNews.summary} coverWidth={1440} coverHeight={810}>
+  <section>
+    <p>Los desarrolladores de los modelos de inteligencia artificial más potentes que operan en Nueva York estrenan obligaciones este año. La ley RAISE, firmada en diciembre de 2025, entró en vigor el 1 de enero de 2027. Su aplicación corresponde a DIGIT, una oficina del Departamento de Servicios Financieros del estado.</p>
+    <p>La novedad es el plazo obligatorio para comunicar fallos graves de seguridad. Según el <a href="https://www.nysenate.gov/legislation/laws/GBS/1422">texto legal</a>, disponen de 72 horas desde que determinan que ha ocurrido un incidente crítico o reúnen indicios suficientes para creer razonablemente que se ha producido.</p>
+  </section>
+  <section>
+    <h2>¿Qué incidentes deben comunicar?</h2>
+    <p>La norma no se refiere a cualquier respuesta equivocada de un chatbot. Incluye, por ejemplo, la pérdida de control de un modelo que provoca lesiones o fallecimientos. También contempla ciertos casos en los que un sistema logra burlar la supervisión de su desarrollador fuera de una prueba diseñada para ello, aumentando de forma sustancial el riesgo de una catástrofe.</p>
+    <p>Si existe un peligro inminente de muerte o lesión física grave, la empresa debe informar a la autoridad competente en un plazo de 24 horas. El <a href="https://www.dfs.ny.gov/digit/public-reporting">portal de RAISE</a> está abierto también a los ciudadanos que tengan conocimiento de un posible incidente crítico.</p>
+  </section>
+  <section>
+    <h2>Seis grandes empresas ya se han registrado</h2>
+    <p>El alcance de la ley depende de la <a href="https://www.nysenate.gov/legislation/laws/GBS/1420">capacidad de cálculo empleada en el entrenamiento</a>: más de 10<sup>26</sup> operaciones. Los desarrolladores que, junto con sus empresas vinculadas, superaron los 500 millones de dólares de ingresos brutos el año anterior tienen obligaciones adicionales. OpenAI, Anthropic, Google, Meta, Microsoft y SpaceX Super Intelligence figuran en el <a href="https://www.dfs.ny.gov/digit/public-reporting">registro oficial</a>.</p>
+    <p>Los desarrolladores afectados deben <a href="https://www.nysenate.gov/legislation/laws/GBS/1421">publicar informes de transparencia</a> al lanzar modelos nuevos o modificados sustancialmente, con sus idiomas, usos previstos y restricciones. Los grandes desarrolladores tienen que explicar, además, sus evaluaciones de riesgos, publicar sus protocolos de seguridad y revisarlos al menos una vez al año.</p>
+    <p>La <a href="https://www.nysenate.gov/legislation/laws/GBS/1427">ley contempla sanciones</a> por incumplimientos de las grandes empresas, de hasta un millón de dólares en la primera infracción y tres millones en las siguientes.</p>
+  </section>
+  <section>
+    <h2>Qué cambia para quienes usamos IA</h2>
+    <p>Imaginemos que un asistente automatizado comete un error al resumir un correo: eso no activa por sí mismo el plazo de 72 horas. La regulación busca prevenir daños especialmente graves y mejorar la información disponible sobre cómo se evalúan los modelos antes de lanzarlos.</p>
+    <p>La obligación es estatal, no una norma para todos los usuarios de España ni un requisito general de aprobación previa. Los informes individuales están exentos del acceso público. Desde 2028, DIGIT publicará resúmenes anuales agregados de los incidentes y recomendaciones. Queda por ver cómo se aplicarán las sanciones y si el sistema mejora la prevención de riesgos en la práctica.</p>
+  </section>
+</ArticleLayout>
